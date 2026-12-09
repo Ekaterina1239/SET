@@ -129,9 +129,15 @@ def memorization(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
-def mcnemar_pairs(df: pd.DataFrame) -> pd.DataFrame:
+def mcnemar_pairs(df: pd.DataFrame, min_n: int = 10) -> pd.DataFrame:
     d0 = df[(df.run == 0) & (df.variant == "buggy")].copy()
     d0["cfg"] = d0.model + " / " + d0.prompt
+    counts = d0.groupby("cfg").id.nunique()
+    keep = counts[counts >= min_n].index
+    skipped = sorted(set(counts.index) - set(keep))
+    if skipped:
+        print(f"McNemar: skipped configs with < {min_n} bugs: {skipped}")
+    d0 = d0[d0.cfg.isin(keep)]
     piv = d0.pivot_table(index="id", columns="cfg", values="outcome", aggfunc="first")
     out = []
     for a, b in itertools.combinations(piv.columns, 2):
@@ -214,6 +220,8 @@ def main():
     ap.add_argument("--dataset", type=Path, default=Path("data/dataset.json"))
     ap.add_argument("--out", type=Path, default=Path("results"))
     ap.add_argument("--tol", type=int, default=2, help="line tolerance for localization")
+    ap.add_argument("--min-n", type=int, default=10,
+                    help="McNemar: only compare configs with at least this many bugs")
     args = ap.parse_args()
 
     df = load(args.results, args.dataset, args.tol)
@@ -221,7 +229,7 @@ def main():
     df.to_csv(args.out / "scored.csv", index=False)
     summary = summarize(df)
     mem = memorization(df)
-    pairs = mcnemar_pairs(df)
+    pairs = mcnemar_pairs(df, args.min_n)
     cats = by_category(df)
     stab = stability(df)
     for name, t in [("summary", summary), ("memorization", mem), ("mcnemar", pairs),

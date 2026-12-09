@@ -1,11 +1,4 @@
 config_a,config_b,n,a_only,b_only,p_value,p_holm
-gemini:gemini-3.5-flash-lite / P1,gemini:gemini-3.6-flash / P1,1,0,0,1.0,1.0
-gemini:gemini-3.5-flash-lite / P1,gemini:gemini-3.8-flash / P1,5,0,1,1.0,1.0
-gemini:gemini-3.5-flash-lite / P1,ollama:qwen2.5-coder:7b / P1,60,0,28,7.450580596923828e-09,7.450580596923828e-08
-gemini:gemini-3.5-flash-lite / P1,ollama:qwen2.5-coder:7b / P2,60,1,18,7.62939453125e-05,0.0006866455078125
-gemini:gemini-3.6-flash / P1,gemini:gemini-3.8-flash / P1,1,0,0,1.0,1.0
-gemini:gemini-3.6-flash / P1,ollama:qwen2.5-coder:7b / P1,1,0,1,1.0,1.0
-gemini:gemini-3.6-flash / P1,ollama:qwen2.5-coder:7b / P2,1,0,1,1.0,1.0
-gemini:gemini-3.8-flash / P1,ollama:qwen2.5-coder:7b / P1,5,0,2,0.5,1.0
-gemini:gemini-3.8-flash / P1,ollama:qwen2.5-coder:7b / P2,5,0,2,0.5,1.0
-ollama:qwen2.5-coder:7b / P1,ollama:qwen2.5-coder:7b / P2,60,12,1,0.00341796875,0.02734375
+gemini:gemini-3.5-flash-lite / P1,ollama:qwen2.5-coder:7b / P1,60,0,28,7.450580596923828e-09,2.2351741790771484e-08
+gemini:gemini-3.5-flash-lite / P1,ollama:qwen2.5-coder:7b / P2,60,1,18,7.62939453125e-05,0.000152587890625
+ollama:qwen2.5-coder:7b / P1,ollama:qwen2.5-coder:7b / P2,60,12,1,0.00341796875,0.00341796875
