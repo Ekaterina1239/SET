@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "black-21",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly writes the input strings to a temporary file with newlines if missing, and returns the file name while keeping the file open after the 'with' block via delete=False.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly writes the input strings to a temporary file with newlines if missing, and returns the file name while keeping the file open after the 'with' block via delete=False."
+ },
+ "input_tokens": 291,
+ "output_tokens": 54,
+ "latency_s": 2.24,
+ "timestamp": "2026-12-07T15:33:02"
+}

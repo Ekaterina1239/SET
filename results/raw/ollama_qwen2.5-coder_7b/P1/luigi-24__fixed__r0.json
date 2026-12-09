@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-24",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [5],\n  \"reason\": \"The `+=` operator is used to concatenate lists, which can lead to unexpected behavior if not handled carefully. It's better to use `extend()` or `command = command + [name, '{0}={1}'.format(prop, value)]` to avoid potential issues.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   5
+  ],
+  "reason": "The `+=` operator is used to concatenate lists, which can lead to unexpected behavior if not handled carefully. It's better to use `extend()` or `command = command + [name, '{0}={1}'.format(prop, value)]` to avoid potential issues."
+ },
+ "input_tokens": 208,
+ "output_tokens": 78,
+ "latency_s": 26.326,
+ "timestamp": "2026-12-07T16:47:46"
+}

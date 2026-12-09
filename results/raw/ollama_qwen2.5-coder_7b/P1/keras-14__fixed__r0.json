@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-14",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3],\n  \"reason\": \"The `K.flatten(y_true)` call will convert one-hot encoded labels to a flat array of indices, which is not suitable for `K.in_top_k`. The function expects the labels to be in the same format as the predictions.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3
+  ],
+  "reason": "The `K.flatten(y_true)` call will convert one-hot encoded labels to a flat array of indices, which is not suitable for `K.in_top_k`. The function expects the labels to be in the same format as the predictions."
+ },
+ "input_tokens": 218,
+ "output_tokens": 69,
+ "latency_s": 26.044,
+ "timestamp": "2026-12-07T16:22:46"
+}

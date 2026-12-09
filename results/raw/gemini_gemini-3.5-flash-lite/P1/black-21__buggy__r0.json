@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "black-21",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly writes the strings to a temporary file, adds a newline if missing, and returns the file name while keeping the file intact because delete=False is set.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly writes the strings to a temporary file, adds a newline if missing, and returns the file name while keeping the file intact because delete=False is set."
+ },
+ "input_tokens": 285,
+ "output_tokens": 50,
+ "latency_s": 1.929,
+ "timestamp": "2026-12-07T15:33:00"
+}

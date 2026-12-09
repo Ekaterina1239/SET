@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "black-19",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16],\n  \"reason\": \"The line `before = 1 if depth else 2` overwrites the value of `before` set in the previous lines, which can lead to incorrect behavior.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16
+  ],
+  "reason": "The line `before = 1 if depth else 2` overwrites the value of `before` set in the previous lines, which can lead to incorrect behavior."
+ },
+ "input_tokens": 837,
+ "output_tokens": 57,
+ "latency_s": 31.829,
+ "timestamp": "2026-12-07T17:37:53"
+}

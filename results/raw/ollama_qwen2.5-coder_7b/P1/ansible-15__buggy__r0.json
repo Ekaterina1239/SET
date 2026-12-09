@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "ansible-15",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [44],\n  \"reason\": \"The condition `any((needs_update('socket'), needs_update('socket')))` will always be `True` because it checks the same key twice. This is likely a mistake and should be `any((needs_update('socket'), needs_update('socket_port')))`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   44
+  ],
+  "reason": "The condition `any((needs_update('socket'), needs_update('socket')))` will always be `True` because it checks the same key twice. This is likely a mistake and should be `any((needs_update('socket'), needs_update('socket_port')))`."
+ },
+ "input_tokens": 902,
+ "output_tokens": 77,
+ "latency_s": 58.471,
+ "timestamp": "2026-12-07T15:52:33"
+}

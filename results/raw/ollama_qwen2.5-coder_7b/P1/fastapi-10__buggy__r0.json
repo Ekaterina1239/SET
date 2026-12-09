@@ -1,0 +1,27 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12, 13, 14, 15, 16, 17, 18, 19],\n  \"reason\": \"The function does not handle the case where `field` is not provided, leading to a potential `TypeError` when calling `jsonable_encoder`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "reason": "The function does not handle the case where `field` is not provided, leading to a potential `TypeError` when calling `jsonable_encoder`."
+ },
+ "input_tokens": 382,
+ "output_tokens": 85,
+ "latency_s": 39.496,
+ "timestamp": "2026-12-07T16:09:01"
+}

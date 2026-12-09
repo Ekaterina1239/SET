@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-15",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function correctly iterates through router routes and handles different route types by forwarding their properties to the appropriate registration methods.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly iterates through router routes and handles different route types by forwarding their properties to the appropriate registration methods."
+ },
+ "input_tokens": 626,
+ "output_tokens": 46,
+ "latency_s": 3.552,
+ "timestamp": "2026-12-07T15:35:01"
+}

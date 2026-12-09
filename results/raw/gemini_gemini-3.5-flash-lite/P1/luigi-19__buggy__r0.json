@@ -1,0 +1,20 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-19",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [25, 27],\n  \"reason\": \"When a task is disabled due to excessive failures, `config.disable_failures` and `config.disable_window` are accessed, but `config` can be `None` (since its default is `None` and line 3 only asserts it when `new_status == FAILED`, not when `new_status` is subsequently changed to `FAILED` internally at line 20), leading to an AttributeError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   25,
+   27
+  ],
+  "reason": "When a task is disabled due to excessive failures, `config.disable_failures` and `config.disable_window` are accessed, but `config` can be `None` (since its default is `None` and line 3 only asserts it when `new_status == FAILED`, not when `new_status` is subsequently changed to `FAILED` internally at line 20), leading to an AttributeError."
+ },
+ "input_tokens": 594,
+ "output_tokens": 118,
+ "latency_s": 1.534,
+ "timestamp": "2026-12-07T15:39:30"
+}

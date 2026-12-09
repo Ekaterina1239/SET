@@ -1,0 +1,30 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-25",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44],\n  \"reason\": \"The code incorrectly handles the 'channels_first' data format for 'torch' mode. It should use the mean and std values for 'torch' mode, but instead, it uses the mean and std values for 'caffe' mode.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "reason": "The code incorrectly handles the 'channels_first' data format for 'torch' mode. It should use the mean and std values for 'torch' mode, but instead, it uses the mean and std values for 'caffe' mode."
+ },
+ "input_tokens": 1010,
+ "output_tokens": 114,
+ "latency_s": 59.333,
+ "timestamp": "2026-12-07T16:31:29"
+}

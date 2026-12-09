@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-9",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4, 5],\n  \"reason\": \"The condition in line 4 will never be true because the `is_python2()` method is not defined for the `TargetVersion` class. This will always return `False`, and the code will never reach line 6.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4,
+   5
+  ],
+  "reason": "The condition in line 4 will never be true because the `is_python2()` method is not defined for the `TargetVersion` class. This will always return `False`, and the code will never reach line 6."
+ },
+ "input_tokens": 287,
+ "output_tokens": 71,
+ "latency_s": 29.944,
+ "timestamp": "2026-12-07T15:55:06"
+}

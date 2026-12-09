@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [7],\n  \"reason\": \"The subtraction of `self.previous_after` from `before` should be done before updating `self.previous_after` to avoid incorrect calculations.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   7
+  ],
+  "reason": "The subtraction of `self.previous_after` from `before` should be done before updating `self.previous_after` to avoid incorrect calculations."
+ },
+ "input_tokens": 282,
+ "output_tokens": 49,
+ "latency_s": 25.06,
+ "timestamp": "2026-12-07T15:53:30"
+}

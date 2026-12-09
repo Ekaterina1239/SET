@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-13",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11, 12],\n  \"reason\": \"The assertions for the prefix do not handle the case where the prefix is an empty string, which is a valid input.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11,
+   12
+  ],
+  "reason": "The assertions for the prefix do not handle the case where the prefix is an empty string, which is a valid input."
+ },
+ "input_tokens": 718,
+ "output_tokens": 55,
+ "latency_s": 41.673,
+ "timestamp": "2026-12-07T17:51:14"
+}

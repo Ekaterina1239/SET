@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [8],\n  \"reason\": \"The lambda function should be defined outside the if statement to avoid redefinition.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   8
+  ],
+  "reason": "The lambda function should be defined outside the if statement to avoid redefinition."
+ },
+ "input_tokens": 257,
+ "output_tokens": 37,
+ "latency_s": 17.577,
+ "timestamp": "2026-12-07T16:39:52"
+}

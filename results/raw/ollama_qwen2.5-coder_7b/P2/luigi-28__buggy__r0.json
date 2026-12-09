@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-28",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 7],\n  \"reason\": \"The function does not handle the case where `run_hive_cmd` returns `None`. Additionally, the partition handling in the `else` block is incorrect.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   7
+  ],
+  "reason": "The function does not handle the case where `run_hive_cmd` returns `None`. Additionally, the partition handling in the `else` block is incorrect."
+ },
+ "input_tokens": 392,
+ "output_tokens": 57,
+ "latency_s": 32.825,
+ "timestamp": "2026-12-08T21:43:58"
+}

@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-18",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [17, 20],\n  \"reason\": \"The `new_status` is being reassigned to `DISABLED` after setting `task.scheduler_disable_time`, which can lead to an infinite loop if the `new_status` is checked again in subsequent conditions.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   17,
+   20
+  ],
+  "reason": "The `new_status` is being reassigned to `DISABLED` after setting `task.scheduler_disable_time`, which can lead to an infinite loop if the `new_status` is checked again in subsequent conditions."
+ },
+ "input_tokens": 638,
+ "output_tokens": 69,
+ "latency_s": 49.811,
+ "timestamp": "2026-12-07T23:21:29"
+}

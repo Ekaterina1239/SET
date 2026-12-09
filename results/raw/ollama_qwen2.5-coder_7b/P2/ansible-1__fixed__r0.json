@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "ansible-1",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The condition in line 12 checks if the collection name is not a valid format, but it does not handle the case where the collection name is a valid format but does not exist in the search paths. This can lead to a false positive if the collection name is valid but not installed.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The condition in line 12 checks if the collection name is not a valid format, but it does not handle the case where the collection name is a valid format but does not exist in the search paths. This can lead to a false positive if the collection name is valid but not installed."
+ },
+ "input_tokens": 998,
+ "output_tokens": 86,
+ "latency_s": 43.674,
+ "timestamp": "2026-12-07T17:29:29"
+}

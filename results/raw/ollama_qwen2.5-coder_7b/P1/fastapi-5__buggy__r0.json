@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-5",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [24, 26],\n  \"reason\": \"The `model_config` attribute is set to `BaseConfig` in both branches of the `if PYDANTIC_1` condition, which is incorrect. In Pydantic 2, `model_config` should be set to `field.model_config`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   24,
+   26
+  ],
+  "reason": "The `model_config` attribute is set to `BaseConfig` in both branches of the `if PYDANTIC_1` condition, which is incorrect. In Pydantic 2, `model_config` should be set to `field.model_config`."
+ },
+ "input_tokens": 957,
+ "output_tokens": 81,
+ "latency_s": 59.197,
+ "timestamp": "2026-12-07T16:05:41"
+}

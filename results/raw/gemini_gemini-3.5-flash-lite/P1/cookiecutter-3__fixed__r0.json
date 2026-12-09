@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "cookiecutter-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [20],\n  \"reason\": \"In Python 3, choice_map.keys() returns a view object rather than a list. Passing a dict_keys object to click.Choice() causes a TypeError because it expects an iterable of strings where it can check containment and membership.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   20
+  ],
+  "reason": "In Python 3, choice_map.keys() returns a view object rather than a list. Passing a dict_keys object to click.Choice() causes a TypeError because it expects an iterable of strings where it can check containment and membership."
+ },
+ "input_tokens": 564,
+ "output_tokens": 76,
+ "latency_s": 1.655,
+ "timestamp": "2026-12-07T15:33:39"
+}

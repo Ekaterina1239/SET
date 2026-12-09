@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.8-flash",
+ "prompt": "P1",
+ "id": "ansible-3",
+ "variant": "renamed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [14], \"reason\": \"The command string contains shell pipes (`|`), but `run_command` executes without a shell by default (`use_unsafe_shell=False`), causing the pipeline not to be interpreted and the command to fail.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14
+  ],
+  "reason": "The command string contains shell pipes (`|`), but `run_command` executes without a shell by default (`use_unsafe_shell=False`), causing the pipeline not to be interpreted and the command to fail."
+ },
+ "input_tokens": 1133,
+ "output_tokens": 62,
+ "latency_s": 952.117,
+ "timestamp": "2026-12-06T00:46:53"
+}

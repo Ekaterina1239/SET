@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-26",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [12, 24, 27],\n  \"reason\": \"The function assumes that `input_ta`, `mask_ta`, and `step_function` are defined and accessible in the scope where `_step` is called. Additionally, the function does not handle the case where `states` or `new_states` might be empty, which could lead to errors.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   12,
+   24,
+   27
+  ],
+  "reason": "The function assumes that `input_ta`, `mask_ta`, and `step_function` are defined and accessible in the scope where `_step` is called. Additionally, the function does not handle the case where `states` or `new_states` might be empty, which could lead to errors."
+ },
+ "input_tokens": 604,
+ "output_tokens": 90,
+ "latency_s": 37.275,
+ "timestamp": "2026-12-07T18:15:33"
+}

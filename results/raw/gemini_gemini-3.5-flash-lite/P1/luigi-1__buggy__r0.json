@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The code correctly retrieves metrics, checks for existence, configures the HTTP handler, and writes the output.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The code correctly retrieves metrics, checks for existence, configures the HTTP handler, and writes the output."
+ },
+ "input_tokens": 194,
+ "output_tokens": 37,
+ "latency_s": 30.399,
+ "timestamp": "2026-12-07T15:38:37"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-15",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function correctly iterates over the router routes, checks types, and properly constructs paths and adds routes.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly iterates over the router routes, checks types, and properly constructs paths and adds routes."
+ },
+ "input_tokens": 572,
+ "output_tokens": 44,
+ "latency_s": 1.556,
+ "timestamp": "2026-12-07T15:34:50"
+}

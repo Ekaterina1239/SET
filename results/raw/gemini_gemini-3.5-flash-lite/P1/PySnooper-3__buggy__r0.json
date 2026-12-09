@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "PySnooper-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly opens the file in append mode, writes the string, and properly manages the file context.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly opens the file in append mode, writes the string, and properly manages the file context."
+ },
+ "input_tokens": 174,
+ "output_tokens": 37,
+ "latency_s": 2.066,
+ "timestamp": "2026-12-07T15:30:10"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "httpie-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [15],\n  \"reason\": \"The `decode('utf8')` method should be applied only if the value is a bytes object, not a string. This will raise a `UnicodeDecodeError` if the value is already a string.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   15
+  ],
+  "reason": "The `decode('utf8')` method should be applied only if the value is a bytes object, not a string. This will raise a `UnicodeDecodeError` if the value is already a string."
+ },
+ "input_tokens": 443,
+ "output_tokens": 65,
+ "latency_s": 27.081,
+ "timestamp": "2026-12-07T17:53:40"
+}

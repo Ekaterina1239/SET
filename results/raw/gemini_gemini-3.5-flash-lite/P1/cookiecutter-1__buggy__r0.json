@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "cookiecutter-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function correctly loads the JSON file, handles decoding errors, applies default and extra context overwrites, and returns the expected ordered dictionary.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly loads the JSON file, handles decoding errors, applies default and extra context overwrites, and returns the expected ordered dictionary."
+ },
+ "input_tokens": 706,
+ "output_tokens": 51,
+ "latency_s": 3.636,
+ "timestamp": "2026-12-07T15:33:25"
+}

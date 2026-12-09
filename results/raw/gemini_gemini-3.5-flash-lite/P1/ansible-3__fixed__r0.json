@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "ansible-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [10], \"reason\": \"The code accesses collected_facts['distribution_release'] which might raise a KeyError if 'distribution_release' is not present in the dictionary.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10
+  ],
+  "reason": "The code accesses collected_facts['distribution_release'] which might raise a KeyError if 'distribution_release' is not present in the dictionary."
+ },
+ "input_tokens": 1120,
+ "output_tokens": 48,
+ "latency_s": 1.547,
+ "timestamp": "2026-12-07T15:30:33"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-14",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles flattening y_true, casting it to int32, and computing the mean top-k categorical accuracy using backend operations.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles flattening y_true, casting it to int32, and computing the mean top-k categorical accuracy using backend operations."
+ },
+ "input_tokens": 236,
+ "output_tokens": 45,
+ "latency_s": 1.783,
+ "timestamp": "2026-12-07T15:36:30"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 15, 16, 17],\n  \"reason\": \"The SQL query string is not properly formatted, leading to potential SQL injection vulnerabilities and incorrect query execution.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   15,
+   16,
+   17
+  ],
+  "reason": "The SQL query string is not properly formatted, leading to potential SQL injection vulnerabilities and incorrect query execution."
+ },
+ "input_tokens": 375,
+ "output_tokens": 55,
+ "latency_s": 25.612,
+ "timestamp": "2026-12-07T16:39:11"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-13",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [7],\n  \"reason\": \"The directory creation logic is incorrect. If `d` is an empty string (which can happen if `new_path` is a file name without a directory), `os.path.exists(d)` will raise a `TypeError` because `os.path.exists` cannot be called with an empty string.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   7
+  ],
+  "reason": "The directory creation logic is incorrect. If `d` is an empty string (which can happen if `new_path` is a file name without a directory), `os.path.exists(d)` will raise a `TypeError` because `os.path.exists` cannot be called with an empty string."
+ },
+ "input_tokens": 232,
+ "output_tokens": 80,
+ "latency_s": 29.817,
+ "timestamp": "2026-12-07T16:40:58"
+}

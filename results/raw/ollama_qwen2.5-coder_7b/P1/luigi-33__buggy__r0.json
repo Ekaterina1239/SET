@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-33",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [19, 20],\n  \"reason\": \"The `exc_desc` string is created using string formatting with `args` and `kwargs`, which can lead to errors if `args` or `kwargs` contain non-representable objects. This can cause mysterious errors.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   19,
+   20
+  ],
+  "reason": "The `exc_desc` string is created using string formatting with `args` and `kwargs`, which can lead to errors if `args` or `kwargs` contain non-representable objects. This can cause mysterious errors."
+ },
+ "input_tokens": 824,
+ "output_tokens": 72,
+ "latency_s": 44.291,
+ "timestamp": "2026-12-07T16:51:45"
+}

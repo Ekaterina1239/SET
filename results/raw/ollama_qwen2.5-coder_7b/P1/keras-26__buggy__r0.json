@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-26",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [12, 13],\n  \"reason\": \"The function assumes that `input_ta` and `mask_ta` are defined in the scope where `_step` is called, which is not guaranteed.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "The function assumes that `input_ta` and `mask_ta` are defined in the scope where `_step` is called, which is not guaranteed."
+ },
+ "input_tokens": 475,
+ "output_tokens": 57,
+ "latency_s": 35.31,
+ "timestamp": "2026-12-07T16:32:04"
+}

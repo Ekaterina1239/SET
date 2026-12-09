@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37],\n  \"reason\": \"The function calls itself recursively without a base case, which will lead to a stack overflow.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37
+  ],
+  "reason": "The function calls itself recursively without a base case, which will lead to a stack overflow."
+ },
+ "input_tokens": 1631,
+ "output_tokens": 41,
+ "latency_s": 59.996,
+ "timestamp": "2026-12-07T17:44:14"
+}

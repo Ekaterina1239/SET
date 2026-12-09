@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.8-flash",
+ "prompt": "P1",
+ "id": "ansible-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [10], \"reason\": \"Accessing collected_facts['distribution_release'] will raise a KeyError if 'distribution_release' is not present in collected_facts; collected_facts.get('distribution_release') should be used instead.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10
+  ],
+  "reason": "Accessing collected_facts['distribution_release'] will raise a KeyError if 'distribution_release' is not present in collected_facts; collected_facts.get('distribution_release') should be used instead."
+ },
+ "input_tokens": 1120,
+ "output_tokens": 62,
+ "latency_s": 142.041,
+ "timestamp": "2026-12-06T00:29:41"
+}

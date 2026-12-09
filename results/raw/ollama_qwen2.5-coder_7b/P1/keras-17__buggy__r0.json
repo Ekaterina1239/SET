@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-17",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [2],\n  \"reason\": \"The `K.cast` on line 2 is unnecessary and can be removed.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   2
+  ],
+  "reason": "The `K.cast` on line 2 is unnecessary and can be removed."
+ },
+ "input_tokens": 196,
+ "output_tokens": 38,
+ "latency_s": 17.05,
+ "timestamp": "2026-12-07T16:23:04"
+}

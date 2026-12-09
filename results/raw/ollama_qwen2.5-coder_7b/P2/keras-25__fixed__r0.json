@@ -1,0 +1,30 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-25",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44],\n  \"reason\": \"The code does not handle the case when `mode` is 'caffe' correctly. It should not perform any normalization or zero-centering for 'caffe' mode.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "reason": "The code does not handle the case when `mode` is 'caffe' correctly. It should not perform any normalization or zero-centering for 'caffe' mode."
+ },
+ "input_tokens": 1112,
+ "output_tokens": 100,
+ "latency_s": 60.602,
+ "timestamp": "2026-12-07T18:14:22"
+}

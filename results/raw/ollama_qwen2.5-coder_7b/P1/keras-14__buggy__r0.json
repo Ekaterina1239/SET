@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-14",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [2],\n  \"reason\": \"The function uses `K.max(y_true, axis=-1)` to find the indices of the maximum values in `y_true`, but it then casts these indices to 'int32' using `K.cast()`. This is unnecessary and incorrect because `K.in_top_k` expects the true labels to be one-hot encoded, not indices.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   2
+  ],
+  "reason": "The function uses `K.max(y_true, axis=-1)` to find the indices of the maximum values in `y_true`, but it then casts these indices to 'int32' using `K.cast()`. This is unnecessary and incorrect because `K.in_top_k` expects the true labels to be one-hot encoded, not indices."
+ },
+ "input_tokens": 198,
+ "output_tokens": 91,
+ "latency_s": 33.747,
+ "timestamp": "2026-12-07T16:22:20"
+}

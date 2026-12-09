@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-6",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The code attempts to modify `received_body` if `len(required_params) == 1` and `not embed`, but this can lead to unexpected behavior if `received_body` is a `FormData` object, as it is not immutable.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The code attempts to modify `received_body` if `len(required_params) == 1` and `not embed`, but this can lead to unexpected behavior if `received_body` is a `FormData` object, as it is not immutable."
+ },
+ "input_tokens": 966,
+ "output_tokens": 76,
+ "latency_s": 44.993,
+ "timestamp": "2026-12-07T17:48:22"
+}

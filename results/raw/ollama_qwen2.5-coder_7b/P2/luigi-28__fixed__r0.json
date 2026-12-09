@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-28",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 10],\n  \"reason\": \"The function does not handle the case where `run_hive_cmd` returns `None`. Additionally, the function does not handle the case where `stdout` is an empty string.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   10
+  ],
+  "reason": "The function does not handle the case where `run_hive_cmd` returns `None`. Additionally, the function does not handle the case where `stdout` is an empty string."
+ },
+ "input_tokens": 394,
+ "output_tokens": 62,
+ "latency_s": 29.225,
+ "timestamp": "2026-12-08T21:44:27"
+}

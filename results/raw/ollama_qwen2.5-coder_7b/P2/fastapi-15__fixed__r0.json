@@ -1,0 +1,17 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-15",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function is correct and handles all edge cases and conditions properly.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function is correct and handles all edge cases and conditions properly."
+ },
+ "input_tokens": 643,
+ "output_tokens": 33,
+ "latency_s": 17.855,
+ "timestamp": "2026-12-07T17:52:44"
+}

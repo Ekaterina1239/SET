@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-15",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly iterates through active tasks, filters them based on status and disable time, and accumulates dependency IDs and task IDs into a set.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly iterates through active tasks, filters them based on status and disable time, and accumulates dependency IDs and task IDs into a set."
+ },
+ "input_tokens": 246,
+ "output_tokens": 44,
+ "latency_s": 1.255,
+ "timestamp": "2026-12-07T15:38:56"
+}

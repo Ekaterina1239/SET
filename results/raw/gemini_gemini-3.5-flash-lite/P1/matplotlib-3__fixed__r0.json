@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly resets internal state variables and calls the marker function to populate them if it is defined.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly resets internal state variables and calls the marker function to populate them if it is defined."
+ },
+ "input_tokens": 327,
+ "output_tokens": 36,
+ "latency_s": 1.63,
+ "timestamp": "2026-12-07T15:40:44"
+}

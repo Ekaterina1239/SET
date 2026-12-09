@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-5",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [66, 67, 68],\n  \"reason\": \"The code incorrectly assumes that if `untar` is True, the file should be saved with a `.tar.gz` extension, which is not always the case. The correct approach is to use the `fname` directly without appending `.tar.gz`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   66,
+   67,
+   68
+  ],
+  "reason": "The code incorrectly assumes that if `untar` is True, the file should be saved with a `.tar.gz` extension, which is not always the case. The correct approach is to use the `fname` directly without appending `.tar.gz`."
+ },
+ "input_tokens": 1776,
+ "output_tokens": 82,
+ "latency_s": 65.31,
+ "timestamp": "2026-12-07T16:18:07"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-6",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly computes weighted metrics and handles masking and sample weighting using Keras backend operations.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly computes weighted metrics and handles masking and sample weighting using Keras backend operations."
+ },
+ "input_tokens": 581,
+ "output_tokens": 34,
+ "latency_s": 5.847,
+ "timestamp": "2026-12-07T15:35:56"
+}

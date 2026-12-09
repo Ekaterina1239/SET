@@ -1,0 +1,25 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [12, 13, 14, 15, 16, 17, 18],\n  \"reason\": \"The error handling for the validation errors is incorrect. The code should handle `ErrorWrapper` and `list` types separately, but it does not correctly extend the `errors` list when `errors_` is a list. This can lead to incomplete error lists and potentially incorrect validation failures.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "reason": "The error handling for the validation errors is incorrect. The code should handle `ErrorWrapper` and `list` types separately, but it does not correctly extend the `errors` list when `errors_` is a list. This can lead to incomplete error lists and potentially incorrect validation failures."
+ },
+ "input_tokens": 484,
+ "output_tokens": 105,
+ "latency_s": 46.334,
+ "timestamp": "2026-12-07T17:49:08"
+}

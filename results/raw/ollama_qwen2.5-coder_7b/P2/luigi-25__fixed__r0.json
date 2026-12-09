@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-25",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [6, 11],\n  \"reason\": \"The condition in line 6 checks if `self.table` is not None, but it should check if `self.table` is not empty. The condition in line 11 checks if the table exists, but it should check if the table exists in the correct database or schema.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   6,
+   11
+  ],
+  "reason": "The condition in line 6 checks if `self.table` is not None, but it should check if `self.table` is not empty. The condition in line 11 checks if the table exists, but it should check if the table exists in the correct database or schema."
+ },
+ "input_tokens": 519,
+ "output_tokens": 83,
+ "latency_s": 48.013,
+ "timestamp": "2026-12-08T06:51:25"
+}

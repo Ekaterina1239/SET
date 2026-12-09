@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "httpie-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [17],\n  \"reason\": \"The list comprehension in line 17 converts the headers to a list of strings, but the function returns a single string. This will cause a TypeError when the function is used.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   17
+  ],
+  "reason": "The list comprehension in line 17 converts the headers to a list of strings, but the function returns a single string. This will cause a TypeError when the function is used."
+ },
+ "input_tokens": 496,
+ "output_tokens": 59,
+ "latency_s": 26.398,
+ "timestamp": "2026-12-07T17:54:42"
+}

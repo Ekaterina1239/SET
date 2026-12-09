@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-6",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The code attempts to modify `received_body` if it's a single field and not embedded, but this can lead to unexpected behavior if `received_body` is a `FormData` object. It's better to create a new dictionary instead of modifying the original one.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The code attempts to modify `received_body` if it's a single field and not embedded, but this can lead to unexpected behavior if `received_body` is a `FormData` object. It's better to create a new dictionary instead of modifying the original one."
+ },
+ "input_tokens": 864,
+ "output_tokens": 80,
+ "latency_s": 48.947,
+ "timestamp": "2026-12-07T16:08:21"
+}

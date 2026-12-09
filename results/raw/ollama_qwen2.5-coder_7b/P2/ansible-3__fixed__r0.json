@@ -1,0 +1,26 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "ansible-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11, 12, 13, 14, 15, 16, 17],\n  \"reason\": \"The code attempts to update 'distribution_release' from 'collected_facts' before it has been set, which can lead to an error if 'distribution_release' is 'NA'. Additionally, the regular expression in line 14 is incorrect and will not match the expected output.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "reason": "The code attempts to update 'distribution_release' from 'collected_facts' before it has been set, which can lead to an error if 'distribution_release' is 'NA'. Additionally, the regular expression in line 14 is incorrect and will not match the expected output."
+ },
+ "input_tokens": 1119,
+ "output_tokens": 108,
+ "latency_s": 51.781,
+ "timestamp": "2026-12-07T17:31:20"
+}

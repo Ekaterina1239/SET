@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "httpie-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [17],\n  \"reason\": \"The list comprehension in line 17 is incorrect. It should be a dictionary comprehension to maintain the headers as a dictionary.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   17
+  ],
+  "reason": "The list comprehension in line 17 is incorrect. It should be a dictionary comprehension to maintain the headers as a dictionary."
+ },
+ "input_tokens": 394,
+ "output_tokens": 48,
+ "latency_s": 22.36,
+ "timestamp": "2026-12-07T16:14:54"
+}

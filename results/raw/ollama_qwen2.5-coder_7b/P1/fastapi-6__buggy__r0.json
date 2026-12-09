@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-6",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The code attempts to modify `received_body` if it is a single field and not embedded, but this can lead to unexpected behavior if `received_body` is a `FormData` object. Additionally, the code does not handle the case where `received_body` is `None` after the modification.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The code attempts to modify `received_body` if it is a single field and not embedded, but this can lead to unexpected behavior if `received_body` is a `FormData` object. Additionally, the code does not handle the case where `received_body` is `None` after the modification."
+ },
+ "input_tokens": 855,
+ "output_tokens": 87,
+ "latency_s": 57.216,
+ "timestamp": "2026-12-07T16:07:32"
+}

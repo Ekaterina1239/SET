@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "black-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [27],\n  \"reason\": \"The condition `wait_for_nl = True` is incorrect because it should be `wait_for_nl = False` when the indent is finished.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   27
+  ],
+  "reason": "The condition `wait_for_nl = True` is incorrect because it should be `wait_for_nl = False` when the indent is finished."
+ },
+ "input_tokens": 517,
+ "output_tokens": 51,
+ "latency_s": 30.389,
+ "timestamp": "2026-12-07T17:36:10"
+}

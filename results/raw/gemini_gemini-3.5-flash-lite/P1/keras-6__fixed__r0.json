@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-6",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles masking, weighting, and dimensional reductions using Keras backend operations.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles masking, weighting, and dimensional reductions using Keras backend operations."
+ },
+ "input_tokens": 586,
+ "output_tokens": 33,
+ "latency_s": 1.913,
+ "timestamp": "2026-12-07T15:35:57"
+}

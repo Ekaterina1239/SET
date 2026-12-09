@@ -1,0 +1,31 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-16",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53],\n  \"reason\": \"The logic for expanding the interval is flawed. The condition in line 42 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. Additionally, the logic for handling the case when both `vmin` and `vmax` are zero is incorrect. It should not set both to `expander` but rather adjust them based on the `expander` value.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53
+  ],
+  "reason": "The logic for expanding the interval is flawed. The condition in line 42 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. Additionally, the logic for handling the case when both `vmin` and `vmax` are zero is incorrect. It should not set both to `expander` but rather adjust them based on the `expander` value."
+ },
+ "input_tokens": 952,
+ "output_tokens": 165,
+ "latency_s": 84.15,
+ "timestamp": "2026-12-09T10:06:38"
+}

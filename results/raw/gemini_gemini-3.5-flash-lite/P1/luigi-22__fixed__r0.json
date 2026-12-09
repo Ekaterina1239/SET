@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-22",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [1], \"reason\": \"Using `time.time()` as a default argument evaluates it only once when the function is defined, not when it is called.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   1
+  ],
+  "reason": "Using `time.time()` as a default argument evaluates it only once when the function is defined, not when it is called."
+ },
+ "input_tokens": 254,
+ "output_tokens": 44,
+ "latency_s": 3.794,
+ "timestamp": "2026-12-07T15:39:43"
+}

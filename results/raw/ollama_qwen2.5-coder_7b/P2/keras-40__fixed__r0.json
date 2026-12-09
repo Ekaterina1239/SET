@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-40",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12, 13, 14],\n  \"reason\": \"The function does not handle the case where `input_shape` has fewer than two dimensions correctly. If `input_shape` has only one dimension, the code will raise an IndexError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12,
+   13,
+   14
+  ],
+  "reason": "The function does not handle the case where `input_shape` has fewer than two dimensions correctly. If `input_shape` has only one dimension, the code will raise an IndexError."
+ },
+ "input_tokens": 459,
+ "output_tokens": 71,
+ "latency_s": 31.899,
+ "timestamp": "2026-12-07T18:22:35"
+}

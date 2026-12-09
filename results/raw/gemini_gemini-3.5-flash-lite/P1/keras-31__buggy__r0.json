@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-31",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function correctly prepares the tensors and calls the TensorFlow CTC loss implementation, handling dimensions and types appropriately.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly prepares the tensors and calls the TensorFlow CTC loss implementation, handling dimensions and types appropriately."
+ },
+ "input_tokens": 557,
+ "output_tokens": 44,
+ "latency_s": 3.484,
+ "timestamp": "2026-12-07T15:37:36"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "ansible-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [55],\n  \"reason\": \"The function returns a tuple with a boolean and a dictionary, but the boolean is not always set to `True` when the function successfully parses the distribution file. This can lead to confusion when the caller expects the boolean to indicate success.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   55
+  ],
+  "reason": "The function returns a tuple with a boolean and a dictionary, but the boolean is not always set to `True` when the function successfully parses the distribution file. This can lead to confusion when the caller expects the boolean to indicate success."
+ },
+ "input_tokens": 993,
+ "output_tokens": 70,
+ "latency_s": 45.603,
+ "timestamp": "2026-12-07T15:49:32"
+}

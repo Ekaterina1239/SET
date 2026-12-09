@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-18",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16, 20],\n  \"reason\": \"The condition in line 16 checks if `new_status` is `FAILED` and `task.can_disable()` is true, but it does not check if `task.status` is not `DISABLED`. This can lead to incorrect behavior if `task.status` is `DISABLED` and `new_status` is `FAILED`. Additionally, the assignment of `new_status` to `DISABLED` in line 20 should be done only if `task.status` is not already `DISABLED` to avoid unnecessary changes.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16,
+   20
+  ],
+  "reason": "The condition in line 16 checks if `new_status` is `FAILED` and `task.can_disable()` is true, but it does not check if `task.status` is not `DISABLED`. This can lead to incorrect behavior if `task.status` is `DISABLED` and `new_status` is `FAILED`. Additionally, the assignment of `new_status` to `DISABLED` in line 20 should be done only if `task.status` is not already `DISABLED` to avoid unnecessary changes."
+ },
+ "input_tokens": 632,
+ "output_tokens": 134,
+ "latency_s": 77.531,
+ "timestamp": "2026-12-07T23:20:39"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-14",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10],\n  \"reason\": \"The `super().update(kwargs)` call should be made before updating the `bbox` attribute to ensure that any necessary updates to the `bbox` are based on the most current state of the object.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10
+  ],
+  "reason": "The `super().update(kwargs)` call should be made before updating the `bbox` attribute to ensure that any necessary updates to the `bbox` are based on the most current state of the object."
+ },
+ "input_tokens": 291,
+ "output_tokens": 63,
+ "latency_s": 35.242,
+ "timestamp": "2026-12-07T16:58:46"
+}

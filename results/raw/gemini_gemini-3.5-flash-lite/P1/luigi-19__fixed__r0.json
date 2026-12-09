@@ -1,0 +1,20 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-19",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [25, 27], \"reason\": \"When a task gets disabled due to excessive failures, config.disable_failures and config.disable_window are accessed. However, config can be None (as asserted only for FAILED, but new_status is later changed to DISABLED), raising an AttributeError.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   25,
+   27
+  ],
+  "reason": "When a task gets disabled due to excessive failures, config.disable_failures and config.disable_window are accessed. However, config can be None (as asserted only for FAILED, but new_status is later changed to DISABLED), raising an AttributeError."
+ },
+ "input_tokens": 601,
+ "output_tokens": 75,
+ "latency_s": 4.089,
+ "timestamp": "2026-12-07T15:39:34"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-23",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [27, 31, 36, 38],\n  \"reason\": \"The code does not handle the case where the first layer is a `Model` or `Sequential` correctly, leading to potential errors when trying to infer the input shape and dtype.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   27,
+   31,
+   36,
+   38
+  ],
+  "reason": "The code does not handle the case where the first layer is a `Model` or `Sequential` correctly, leading to potential errors when trying to infer the input shape and dtype."
+ },
+ "input_tokens": 1194,
+ "output_tokens": 71,
+ "latency_s": 40.403,
+ "timestamp": "2026-12-07T18:05:00"
+}

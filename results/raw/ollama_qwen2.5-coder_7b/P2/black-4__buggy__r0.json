@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "black-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [7],\n  \"reason\": \"The subtraction of `self.previous_after` from `before` might result in a negative value, which could be incorrect depending on the intended behavior.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   7
+  ],
+  "reason": "The subtraction of `self.previous_after` from `before` might result in a negative value, which could be incorrect depending on the intended behavior."
+ },
+ "input_tokens": 384,
+ "output_tokens": 51,
+ "latency_s": 27.351,
+ "timestamp": "2026-12-07T17:34:22"
+}

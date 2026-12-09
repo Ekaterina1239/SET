@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "black-20",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [24], \"reason\": \"The variable `src_buffer` is accessed outside the `with` block where it was defined, which can cause a NameError or use a closed file's encoding attribute depending on the Python version and scope rules.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   24
+  ],
+  "reason": "The variable `src_buffer` is accessed outside the `with` block where it was defined, which can cause a NameError or use a closed file's encoding attribute depending on the Python version and scope rules."
+ },
+ "input_tokens": 609,
+ "output_tokens": 63,
+ "latency_s": 2.497,
+ "timestamp": "2026-12-07T15:32:58"
+}

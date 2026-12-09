@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The code correctly implements the logic for generating OpenAPI paths, operations, parameters, and responses without any syntax or runtime bugs.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The code correctly implements the logic for generating OpenAPI paths, operations, parameters, and responses without any syntax or runtime bugs."
+ },
+ "input_tokens": 1808,
+ "output_tokens": 40,
+ "latency_s": 1.672,
+ "timestamp": "2026-12-07T15:33:44"
+}

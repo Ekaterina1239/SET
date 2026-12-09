@@ -1,0 +1,25 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-9",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 15, 16, 17, 18, 19, 20],\n  \"reason\": \"The code attempts to set the radius and width of the patch before setting the center, which can lead to incorrect rendering if the center is not properly set first.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "reason": "The code attempts to set the radius and width of the patch before setting the center, which can lead to incorrect rendering if the center is not properly set first."
+ },
+ "input_tokens": 764,
+ "output_tokens": 79,
+ "latency_s": 45.938,
+ "timestamp": "2026-12-07T16:55:15"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly validates the input, translates keyword arguments, handles both 'reset' and update workflows appropriately for major, minor, or both tick sets, and marks the object as stale.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly validates the input, translates keyword arguments, handles both 'reset' and update workflows appropriately for major, minor, or both tick sets, and marks the object as stale."
+ },
+ "input_tokens": 615,
+ "output_tokens": 53,
+ "latency_s": 2.65,
+ "timestamp": "2026-12-07T15:40:59"
+}

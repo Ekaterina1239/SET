@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [8],\n  \"reason\": \"The condition `len(self.tasks) < state.num_pending_tasks()` may be incorrect because `state.num_pending_tasks()` might not accurately reflect the number of pending tasks in `self.tasks`. This could lead to unnecessary filtering or missing tasks.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   8
+  ],
+  "reason": "The condition `len(self.tasks) < state.num_pending_tasks()` may be incorrect because `state.num_pending_tasks()` might not accurately reflect the number of pending tasks in `self.tasks`. This could lead to unnecessary filtering or missing tasks."
+ },
+ "input_tokens": 359,
+ "output_tokens": 69,
+ "latency_s": 29.773,
+ "timestamp": "2026-12-07T18:38:15"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [15],\n  \"reason\": \"The function `filter_sk_params` is not defined in the provided code snippet.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   15
+  ],
+  "reason": "The function `filter_sk_params` is not defined in the provided code snippet."
+ },
+ "input_tokens": 325,
+ "output_tokens": 39,
+ "latency_s": 17.138,
+ "timestamp": "2026-12-07T16:19:41"
+}

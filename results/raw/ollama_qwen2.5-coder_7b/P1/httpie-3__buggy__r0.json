@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "httpie-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11],\n  \"reason\": \"The code attempts to decode the value of 'User-Agent' headers, which is unnecessary and could raise an exception if the value is not bytes.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11
+  ],
+  "reason": "The code attempts to decode the value of 'User-Agent' headers, which is unnecessary and could raise an exception if the value is not bytes."
+ },
+ "input_tokens": 311,
+ "output_tokens": 56,
+ "latency_s": 24.577,
+ "timestamp": "2026-12-07T16:13:32"
+}

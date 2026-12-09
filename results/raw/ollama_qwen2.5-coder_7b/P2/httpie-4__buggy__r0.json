@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "httpie-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16],\n  \"reason\": \"The code attempts to split the 'Host' header value by '@', which can lead to an incorrect result if the 'Host' header does not contain '@'. This could happen if the 'Host' header is a valid domain name without an '@' symbol.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16
+  ],
+  "reason": "The code attempts to split the 'Host' header value by '@', which can lead to an incorrect result if the 'Host' header does not contain '@'. This could happen if the 'Host' header is a valid domain name without an '@' symbol."
+ },
+ "input_tokens": 497,
+ "output_tokens": 75,
+ "latency_s": 34.842,
+ "timestamp": "2026-12-07T17:54:15"
+}

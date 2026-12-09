@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-16",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles edge cases, checks for finiteness, avoids singularities, and properly respects the increasing flag.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles edge cases, checks for finiteness, avoids singularities, and properly respects the increasing flag."
+ },
+ "input_tokens": 810,
+ "output_tokens": 37,
+ "latency_s": 1.99,
+ "timestamp": "2026-12-07T15:41:24"
+}

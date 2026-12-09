@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-26",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [12, 24, 27],\n  \"reason\": \"The function assumes that `input_ta`, `mask_ta`, and `step_function` are defined and accessible in the scope where `_step` is called. Additionally, the function does not handle the case where `output_ta_t` is not a TensorArray, which could lead to a runtime error.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   12,
+   24,
+   27
+  ],
+  "reason": "The function assumes that `input_ta`, `mask_ta`, and `step_function` are defined and accessible in the scope where `_step` is called. Additionally, the function does not handle the case where `output_ta_t` is not a TensorArray, which could lead to a runtime error."
+ },
+ "input_tokens": 502,
+ "output_tokens": 91,
+ "latency_s": 36.351,
+ "timestamp": "2026-12-07T16:32:41"
+}

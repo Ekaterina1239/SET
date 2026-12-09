@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [8, 9],\n  \"reason\": \"The condition in line 8 is incorrect. It checks if the number of tasks is less than the number of pending tasks, which is not the intended logic. The lambda function in line 9 filters tasks based on their status, but it should filter based on the worker ID and the state's pending tasks.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   8,
+   9
+  ],
+  "reason": "The condition in line 8 is incorrect. It checks if the number of tasks is less than the number of pending tasks, which is not the intended logic. The lambda function in line 9 filters tasks based on their status, but it should filter based on the worker ID and the state's pending tasks."
+ },
+ "input_tokens": 372,
+ "output_tokens": 87,
+ "latency_s": 38.685,
+ "timestamp": "2026-12-07T18:38:54"
+}

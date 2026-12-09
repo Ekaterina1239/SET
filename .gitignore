@@ -1,0 +1,36 @@
+# --- Secrets: never publish API keys ---
+.env
+*.env
+*.key
+api_key*.txt
+secrets*
+
+# --- Python virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Large external code (re-created by prepare_dataset.py) ---
+BugsInPy/
+.repo_cache/
+
+# --- Unused files ---
+data/subset60.json
+
+# --- Word drafts of the paper (not part of the code release) ---
+*.docx
+~$*
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

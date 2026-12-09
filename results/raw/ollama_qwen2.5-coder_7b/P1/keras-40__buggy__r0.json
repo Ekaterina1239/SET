@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-40",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16],\n  \"reason\": \"The variable `self.states` is not defined, which will cause an AttributeError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16
+  ],
+  "reason": "The variable `self.states` is not defined, which will cause an AttributeError."
+ },
+ "input_tokens": 347,
+ "output_tokens": 39,
+ "latency_s": 22.634,
+ "timestamp": "2026-12-07T16:37:25"
+}

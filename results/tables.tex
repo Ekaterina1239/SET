@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & prompt & recall & detect_rate & fpr & precision & f1 & mean_latency_s & cost_per_review_usd \\
+\midrule
+ollama:qwen2.5-coder:7b & P1 & 0.55 & 0.98 & 0.98 & 0.28 & 0.37 & 37.66 & -- \\
+ollama:qwen2.5-coder:7b & P2 & 0.37 & 0.78 & 0.77 & 0.24 & 0.29 & 853.55 & -- \\
+gemini:gemini-3.8-flash & P1 & 0.20 & 0.40 & 0.20 & 0.33 & 0.25 & 132.68 & -- \\
+gemini:gemini-3.5-flash-lite & P1 & 0.08 & 0.20 & 0.15 & 0.24 & 0.12 & 2.61 & -- \\
+gemini:gemini-3.6-flash & P1 & 0.00 & 0.00 & -- & -- & -- & 14.06 & -- \\
+\bottomrule
+\end{tabular}
+
+\begin{tabular}{llrrrr}
+\toprule
+model & prompt & recall_original & recall_renamed & delta_pp & mcnemar_p \\
+\midrule
+gemini:gemini-3.8-flash & P1 & 0.25 & 0.25 & 0.00 & 1.00 \\
+\bottomrule
+\end{tabular}

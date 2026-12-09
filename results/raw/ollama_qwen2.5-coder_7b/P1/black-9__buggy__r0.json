@@ -1,0 +1,27 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-9",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 4, 5, 6, 7, 8, 9, 10, 11],\n  \"reason\": \"The function does not correctly handle the case where there are both Python 2 and Python 3 versions in the target_versions set. It should return a list that includes both Python 2 and Python 3 grammars.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "reason": "The function does not correctly handle the case where there are both Python 2 and Python 3 versions in the target_versions set. It should return a list that includes both Python 2 and Python 3 grammars."
+ },
+ "input_tokens": 278,
+ "output_tokens": 92,
+ "latency_s": 40.401,
+ "timestamp": "2026-12-07T15:54:36"
+}

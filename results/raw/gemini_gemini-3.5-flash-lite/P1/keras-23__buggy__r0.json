@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-23",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles adding layers to a sequential model, including input shape inference and validation checks.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles adding layers to a sequential model, including input shape inference and validation checks."
+ },
+ "input_tokens": 1251,
+ "output_tokens": 35,
+ "latency_s": 1.776,
+ "timestamp": "2026-12-07T15:36:56"
+}

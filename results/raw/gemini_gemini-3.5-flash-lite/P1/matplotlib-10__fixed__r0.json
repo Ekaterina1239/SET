@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles parameter updates, resets, and translating keyword arguments for major and minor ticks without any apparent defects.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles parameter updates, resets, and translating keyword arguments for major and minor ticks without any apparent defects."
+ },
+ "input_tokens": 696,
+ "output_tokens": 39,
+ "latency_s": 1.263,
+ "timestamp": "2026-12-07T15:41:06"
+}

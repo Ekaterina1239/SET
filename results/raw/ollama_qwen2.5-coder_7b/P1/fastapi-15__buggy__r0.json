@@ -1,0 +1,43 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-15",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34],\n  \"reason\": \"The function does not handle the case where the router has no routes.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "reason": "The function does not handle the case where the router has no routes."
+ },
+ "input_tokens": 496,
+ "output_tokens": 133,
+ "latency_s": 52.182,
+ "timestamp": "2026-12-07T16:12:29"
+}

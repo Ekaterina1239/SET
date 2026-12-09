@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "httpie-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11],\n  \"reason\": \"The code attempts to decode the value as UTF-8, but it should only do so if the value is a bytes object. If the value is already a string, decoding it will raise a TypeError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11
+  ],
+  "reason": "The code attempts to decode the value as UTF-8, but it should only do so if the value is a bytes object. If the value is already a string, decoding it will raise a TypeError."
+ },
+ "input_tokens": 413,
+ "output_tokens": 68,
+ "latency_s": 29.191,
+ "timestamp": "2026-12-07T17:53:13"
+}

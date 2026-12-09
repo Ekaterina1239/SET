@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-17",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly computes the sparse categorical accuracy using backend operations by comparing the true labels and the argmax of predictions.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly computes the sparse categorical accuracy using backend operations by comparing the true labels and the argmax of predictions."
+ },
+ "input_tokens": 211,
+ "output_tokens": 39,
+ "latency_s": 1.834,
+ "timestamp": "2026-12-07T15:36:32"
+}

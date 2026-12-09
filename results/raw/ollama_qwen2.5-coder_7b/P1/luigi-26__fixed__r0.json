@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-26",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16, 20],\n  \"reason\": \"The `arglist` is not initialized when `ssh_config` is `None`, leading to an `UnboundLocalError` when `job.jar()` is called. Additionally, the `job.jar()` check is redundant when `ssh_config` is `None`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16,
+   20
+  ],
+  "reason": "The `arglist` is not initialized when `ssh_config` is `None`, leading to an `UnboundLocalError` when `job.jar()` is called. Additionally, the `job.jar()` check is redundant when `ssh_config` is `None`."
+ },
+ "input_tokens": 679,
+ "output_tokens": 81,
+ "latency_s": 35.377,
+ "timestamp": "2026-12-07T16:50:15"
+}

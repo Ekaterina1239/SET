@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-26",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [17, 21],\n  \"reason\": \"The function does not handle the case where `job.jar()` is None or does not exist. This can lead to a `HadoopJarJobError` being raised without a proper error message.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   17,
+   21
+  ],
+  "reason": "The function does not handle the case where `job.jar()` is None or does not exist. This can lead to a `HadoopJarJobError` being raised without a proper error message."
+ },
+ "input_tokens": 762,
+ "output_tokens": 66,
+ "latency_s": 53470.085,
+ "timestamp": "2026-12-08T21:42:35"
+}

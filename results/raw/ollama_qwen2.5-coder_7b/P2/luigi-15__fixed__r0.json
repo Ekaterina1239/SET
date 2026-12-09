@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-15",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The condition in line 4 is incorrect. It should be `if task.status not in (DONE, DISABLED, UNKNOWN) and task.scheduler_disable_time is None:` to ensure that only tasks that are not done, disabled, or unknown, and are not scheduler-disabled, are considered necessary.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The condition in line 4 is incorrect. It should be `if task.status not in (DONE, DISABLED, UNKNOWN) and task.scheduler_disable_time is None:` to ensure that only tasks that are not done, disabled, or unknown, and are not scheduler-disabled, are considered necessary."
+ },
+ "input_tokens": 328,
+ "output_tokens": 81,
+ "latency_s": 778.074,
+ "timestamp": "2026-12-07T18:53:13"
+}

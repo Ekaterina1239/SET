@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-11",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly checks the conditions for a scalar field using standard boolean logic and valid helper functions.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly checks the conditions for a scalar field using standard boolean logic and valid helper functions."
+ },
+ "input_tokens": 231,
+ "output_tokens": 35,
+ "latency_s": 1.808,
+ "timestamp": "2026-12-07T15:34:43"
+}

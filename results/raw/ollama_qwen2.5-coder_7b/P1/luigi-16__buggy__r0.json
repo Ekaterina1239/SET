@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-16",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 20],\n  \"reason\": \"The code does not handle the case where `assistant_ids` is empty correctly. It should use an empty set instead of an empty tuple.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   20
+  ],
+  "reason": "The code does not handle the case where `assistant_ids` is empty correctly. It should use an empty set instead of an empty tuple."
+ },
+ "input_tokens": 431,
+ "output_tokens": 55,
+ "latency_s": 27.428,
+ "timestamp": "2026-12-07T16:42:39"
+}

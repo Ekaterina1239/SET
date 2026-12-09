@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-39",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [13, 17],\n  \"reason\": \"The code incorrectly calculates the average value for each key in `self.sum_values`. The current implementation divides the sum by the number of steps, which is incorrect. It should divide by the number of steps minus the initial step count.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   13,
+   17
+  ],
+  "reason": "The code incorrectly calculates the average value for each key in `self.sum_values`. The current implementation divides the sum by the number of steps, which is incorrect. It should divide by the number of steps minus the initial step count."
+ },
+ "input_tokens": 1602,
+ "output_tokens": 73,
+ "latency_s": 77.365,
+ "timestamp": "2026-12-07T16:35:54"
+}

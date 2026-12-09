@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-17",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles edge cases such as infinite or NaN inputs, range ordering, and singularity checks according to standard matplotlib implementation.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles edge cases such as infinite or NaN inputs, range ordering, and singularity checks according to standard matplotlib implementation."
+ },
+ "input_tokens": 804,
+ "output_tokens": 41,
+ "latency_s": 2.015,
+ "timestamp": "2026-12-07T15:41:28"
+}

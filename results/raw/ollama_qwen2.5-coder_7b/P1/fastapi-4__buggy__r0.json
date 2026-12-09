@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37],\n  \"reason\": \"The line 37 is missing a comma, which will cause a syntax error.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37
+  ],
+  "reason": "The line 37 is missing a comma, which will cause a syntax error."
+ },
+ "input_tokens": 1529,
+ "output_tokens": 40,
+ "latency_s": 66.04,
+ "timestamp": "2026-12-07T16:03:43"
+}

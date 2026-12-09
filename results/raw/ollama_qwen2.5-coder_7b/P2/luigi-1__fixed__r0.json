@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-1",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The condition `if metrics:` will always be true because `generate_latest()` returns a non-empty string even if there are no metrics. This will lead to an infinite loop if the function is called repeatedly.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The condition `if metrics:` will always be true because `generate_latest()` returns a non-empty string even if there are no metrics. This will lead to an infinite loop if the function is called repeatedly."
+ },
+ "input_tokens": 303,
+ "output_tokens": 63,
+ "latency_s": 26.926,
+ "timestamp": "2026-12-07T18:23:32"
+}

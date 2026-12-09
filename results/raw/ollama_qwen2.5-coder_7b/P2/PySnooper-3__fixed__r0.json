@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "PySnooper-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [1],\n  \"reason\": \"The function does not use the 'output' parameter, which is expected to be the file name or file object to write to.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   1
+  ],
+  "reason": "The function does not use the 'output' parameter, which is expected to be the file name or file object to write to."
+ },
+ "input_tokens": 273,
+ "output_tokens": 48,
+ "latency_s": 19.837,
+ "timestamp": "2026-12-07T17:27:59"
+}

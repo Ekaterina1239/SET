@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.8-flash",
+ "prompt": "P1",
+ "id": "ansible-1",
+ "variant": "renamed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [20], \"reason\": \"Ansible collections are installed inside an 'ansible_collections' subdirectory within each search path. Omitting 'ansible_collections' from the joined path prevents installed collections from being found.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   20
+  ],
+  "reason": "Ansible collections are installed inside an 'ansible_collections' subdirectory within each search path. Omitting 'ansible_collections' from the joined path prevents installed collections from being found."
+ },
+ "input_tokens": 926,
+ "output_tokens": 57,
+ "latency_s": 78.462,
+ "timestamp": "2026-12-06T00:10:17"
+}

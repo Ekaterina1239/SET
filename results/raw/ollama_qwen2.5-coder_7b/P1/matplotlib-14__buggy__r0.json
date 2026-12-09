@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-14",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [5, 6],\n  \"reason\": \"The `kwargs.pop(\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   5,
+   6
+  ],
+  "reason": "The `kwargs.pop("
+ },
+ "input_tokens": 230,
+ "output_tokens": 31,
+ "latency_s": 16.177,
+ "timestamp": "2026-12-07T16:58:11"
+}

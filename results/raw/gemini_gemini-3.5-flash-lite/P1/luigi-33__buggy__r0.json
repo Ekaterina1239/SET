@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-33",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly binds positional and keyword arguments to parameters, checks for duplicates, handles defaults, and ensures hashability of lists and sets.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly binds positional and keyword arguments to parameters, checks for duplicates, handles defaults, and ensures hashability of lists and sets."
+ },
+ "input_tokens": 931,
+ "output_tokens": 43,
+ "latency_s": 1.504,
+ "timestamp": "2026-12-07T15:40:33"
+}

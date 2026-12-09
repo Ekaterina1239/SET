@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-17",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function correctly handles type conversion, range expansion, infinites, NaNs, and ordering constraints according to its specification.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles type conversion, range expansion, infinites, NaNs, and ordering constraints according to its specification."
+ },
+ "input_tokens": 885,
+ "output_tokens": 47,
+ "latency_s": 1.775,
+ "timestamp": "2026-12-07T15:41:30"
+}

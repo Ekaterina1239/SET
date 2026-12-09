@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-6",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 29],\n  \"reason\": \"The function `fn` is not defined, and the variable `K` is not defined.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   29
+  ],
+  "reason": "The function `fn` is not defined, and the variable `K` is not defined."
+ },
+ "input_tokens": 520,
+ "output_tokens": 46,
+ "latency_s": 29.422,
+ "timestamp": "2026-12-07T16:18:36"
+}

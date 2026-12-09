@@ -1,0 +1,23 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-16",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37, 38, 39, 40, 41],\n  \"reason\": \"The condition in line 38 will always be true because the maximum absolute value of the endpoints is always greater than the threshold in line 39. This will cause the interval to be expanded to the minimum possible values, which is not the intended behavior.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "reason": "The condition in line 38 will always be true because the maximum absolute value of the endpoints is always greater than the threshold in line 39. This will cause the interval to be expanded to the minimum possible values, which is not the intended behavior."
+ },
+ "input_tokens": 776,
+ "output_tokens": 91,
+ "latency_s": 50.192,
+ "timestamp": "2026-12-07T16:59:36"
+}

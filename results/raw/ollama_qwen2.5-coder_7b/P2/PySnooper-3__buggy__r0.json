@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "PySnooper-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [1],\n  \"reason\": \"The function does not take an argument `output_path`, which is used in the `open` function. This will result in a `NameError`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   1
+  ],
+  "reason": "The function does not take an argument `output_path`, which is used in the `open` function. This will result in a `NameError`."
+ },
+ "input_tokens": 274,
+ "output_tokens": 53,
+ "latency_s": 34.699,
+ "timestamp": "2026-12-07T17:27:39"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The code is correct; it properly filters arguments and uses numpy squeeze to format the predictions.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The code is correct; it properly filters arguments and uses numpy squeeze to format the predictions."
+ },
+ "input_tokens": 348,
+ "output_tokens": 34,
+ "latency_s": 2.713,
+ "timestamp": "2026-12-07T15:36:02"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The method `configure_http_handler` is being called on the `metrics` object, but it is not clear if this method is defined or if it is appropriate to call it on the `metrics` object. This could lead to an AttributeError if the method does not exist.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The method `configure_http_handler` is being called on the `metrics` object, but it is not clear if this method is defined or if it is appropriate to call it on the `metrics` object. This could lead to an AttributeError if the method does not exist."
+ },
+ "input_tokens": 188,
+ "output_tokens": 77,
+ "latency_s": 27.143,
+ "timestamp": "2026-12-07T16:38:25"
+}

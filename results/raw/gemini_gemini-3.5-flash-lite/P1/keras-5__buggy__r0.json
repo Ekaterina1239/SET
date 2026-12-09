@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-5",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The code correctly implements file downloading, caching, integrity validation using hashes, and archive extraction without any functional defects.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The code correctly implements file downloading, caching, integrity validation using hashes, and archive extraction without any functional defects."
+ },
+ "input_tokens": 1935,
+ "output_tokens": 46,
+ "latency_s": 1.745,
+ "timestamp": "2026-12-07T15:35:41"
+}

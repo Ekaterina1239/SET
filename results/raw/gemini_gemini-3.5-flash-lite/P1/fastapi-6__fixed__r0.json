@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-6",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles body-to-argument mapping, parameter embedding, and async file reading using Pydantic fields.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles body-to-argument mapping, parameter embedding, and async file reading using Pydantic fields."
+ },
+ "input_tokens": 1007,
+ "output_tokens": 40,
+ "latency_s": 1.898,
+ "timestamp": "2026-12-07T15:34:37"
+}

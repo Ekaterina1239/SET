@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "ansible-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The function does not handle the case where the collection name is not in the expected format 'namespace.name'. This can lead to an incorrect error message.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The function does not handle the case where the collection name is not in the expected format 'namespace.name'. This can lead to an incorrect error message."
+ },
+ "input_tokens": 802,
+ "output_tokens": 57,
+ "latency_s": 39.978,
+ "timestamp": "2026-12-07T15:47:57"
+}

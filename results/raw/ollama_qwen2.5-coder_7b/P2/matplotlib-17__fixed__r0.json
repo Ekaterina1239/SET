@@ -1,0 +1,31 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-17",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53],\n  \"reason\": \"The logic for expanding the interval is flawed. The condition in line 43 is too restrictive and can lead to incorrect results. The conditions in lines 44-53 do not handle all edge cases properly.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53
+  ],
+  "reason": "The logic for expanding the interval is flawed. The condition in line 43 is too restrictive and can lead to incorrect results. The conditions in lines 44-53 do not handle all edge cases properly."
+ },
+ "input_tokens": 946,
+ "output_tokens": 115,
+ "latency_s": 59.533,
+ "timestamp": "2026-12-09T10:08:36"
+}

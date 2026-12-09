@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-24",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [20], \"reason\": \"tf.summary.histogram expects a tensor, but `grads` is passed as a list of tensors on line 20, which will cause a TypeError.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   20
+  ],
+  "reason": "tf.summary.histogram expects a tensor, but `grads` is passed as a list of tensors on line 20, which will cause a TypeError."
+ },
+ "input_tokens": 1476,
+ "output_tokens": 51,
+ "latency_s": 3.365,
+ "timestamp": "2026-12-07T15:37:08"
+}

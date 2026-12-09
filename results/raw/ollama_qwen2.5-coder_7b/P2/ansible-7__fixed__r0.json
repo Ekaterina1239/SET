@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "ansible-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 6],\n  \"reason\": \"The function incorrectly checks for 'vlan_id' in 'to_remove' and 'to_set' on lines 3 and 6, which will never be true because 'to_remove' and 'to_set' are separate parameters.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   6
+  ],
+  "reason": "The function incorrectly checks for 'vlan_id' in 'to_remove' and 'to_set' on lines 3 and 6, which will never be true because 'to_remove' and 'to_set' are separate parameters."
+ },
+ "input_tokens": 438,
+ "output_tokens": 71,
+ "latency_s": 35.647,
+ "timestamp": "2026-12-07T17:32:34"
+}

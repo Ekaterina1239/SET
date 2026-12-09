@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-14",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3],\n  \"reason\": \"The function assumes that `y_true` is always a 2D tensor with shape `(num_samples, 1)`, but it should handle cases where `y_true` is already a 1D tensor.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3
+  ],
+  "reason": "The function assumes that `y_true` is always a 2D tensor with shape `(num_samples, 1)`, but it should handle cases where `y_true` is already a 1D tensor."
+ },
+ "input_tokens": 320,
+ "output_tokens": 65,
+ "latency_s": 29.109,
+ "timestamp": "2026-12-07T18:02:04"
+}

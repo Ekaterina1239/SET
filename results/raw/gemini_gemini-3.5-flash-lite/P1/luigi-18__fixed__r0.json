@@ -1,0 +1,21 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-18",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [25, 27, 28], \"reason\": \"When task.has_excessive_failures() triggers the email notification, it accesses attributes on 'config' (disable_failures, disable_window, disable_persist), but 'config' is only checked for not None when new_status == FAILED, which could lead to an AttributeError if config is None.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   25,
+   27,
+   28
+  ],
+  "reason": "When task.has_excessive_failures() triggers the email notification, it accesses attributes on 'config' (disable_failures, disable_window, disable_persist), but 'config' is only checked for not None when new_status == FAILED, which could lead to an AttributeError if config is None."
+ },
+ "input_tokens": 607,
+ "output_tokens": 91,
+ "latency_s": 1.565,
+ "timestamp": "2026-12-07T15:39:22"
+}

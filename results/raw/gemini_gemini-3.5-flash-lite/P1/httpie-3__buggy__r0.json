@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "httpie-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [10], \"reason\": \"Calling `.decode('utf8')` on `value` assumes `value` is always of type `bytes`, which will raise an `AttributeError` if `request_headers` contains string values (which is standard for dictionaries in Python 3).\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10
+  ],
+  "reason": "Calling `.decode('utf8')` on `value` assumes `value` is always of type `bytes`, which will raise an `AttributeError` if `request_headers` contains string values (which is standard for dictionaries in Python 3)."
+ },
+ "input_tokens": 331,
+ "output_tokens": 70,
+ "latency_s": 2.502,
+ "timestamp": "2026-12-07T15:35:03"
+}

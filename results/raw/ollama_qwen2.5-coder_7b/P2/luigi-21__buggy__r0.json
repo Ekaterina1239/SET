@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-21",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 15, 16],\n  \"reason\": \"The function does not handle the case where `use_dynamic_argparse` is `None`. It should default to `False` if not provided.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   15,
+   16
+  ],
+  "reason": "The function does not handle the case where `use_dynamic_argparse` is `None`. It should default to `False` if not provided."
+ },
+ "input_tokens": 481,
+ "output_tokens": 60,
+ "latency_s": 42.658,
+ "timestamp": "2026-12-07T23:24:33"
+}

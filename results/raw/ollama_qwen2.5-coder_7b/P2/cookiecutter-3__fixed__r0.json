@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "cookiecutter-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12, 13, 14],\n  \"reason\": \"The function does not handle the case where `options` is an empty list or not a list. It should raise a `ValueError` if `options` is empty and a `TypeError` if `options` is not a list.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12,
+   13,
+   14
+  ],
+  "reason": "The function does not handle the case where `options` is an empty list or not a list. It should raise a `ValueError` if `options` is empty and a `TypeError` if `options` is not a list."
+ },
+ "input_tokens": 615,
+ "output_tokens": 83,
+ "latency_s": 34.938,
+ "timestamp": "2026-12-07T17:42:30"
+}

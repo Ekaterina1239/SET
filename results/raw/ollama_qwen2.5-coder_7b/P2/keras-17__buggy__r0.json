@@ -1,0 +1,17 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-17",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function appears to be correctly implementing sparse categorical accuracy using Keras backend functions.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function appears to be correctly implementing sparse categorical accuracy using Keras backend functions."
+ },
+ "input_tokens": 298,
+ "output_tokens": 36,
+ "latency_s": 18.241,
+ "timestamp": "2026-12-07T18:02:22"
+}

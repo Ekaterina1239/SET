@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles validation, error collection, serialization, and default arguments without any logical defects.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles validation, error collection, serialization, and default arguments without any logical defects."
+ },
+ "input_tokens": 457,
+ "output_tokens": 35,
+ "latency_s": 1.746,
+ "timestamp": "2026-12-07T15:34:41"
+}

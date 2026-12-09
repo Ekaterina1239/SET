@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [12],\n  \"reason\": \"The function `_recache` calls `_marker_function` without checking if it is callable, which could lead to a `TypeError` if `_marker_function` is not a function.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   12
+  ],
+  "reason": "The function `_recache` calls `_marker_function` without checking if it is callable, which could lead to a `TypeError` if `_marker_function` is not a function."
+ },
+ "input_tokens": 269,
+ "output_tokens": 59,
+ "latency_s": 24.041,
+ "timestamp": "2026-12-07T16:52:46"
+}

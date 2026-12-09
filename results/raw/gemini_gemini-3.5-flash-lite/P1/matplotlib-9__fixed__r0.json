@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-9",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [43], \"reason\": \"Calling `.set()` on a transform object is incorrect in Matplotlib; it should be assignment (`self._yaxis_text_transform = yaxis_text_transform`).\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   43
+  ],
+  "reason": "Calling `.set()` on a transform object is incorrect in Matplotlib; it should be assignment (`self._yaxis_text_transform = yaxis_text_transform`)."
+ },
+ "input_tokens": 884,
+ "output_tokens": 53,
+ "latency_s": 1.299,
+ "timestamp": "2026-12-07T15:40:56"
+}

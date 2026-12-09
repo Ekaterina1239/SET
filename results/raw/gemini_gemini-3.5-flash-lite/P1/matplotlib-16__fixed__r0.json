@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-16",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles edge cases, floating-point conversions, and interval adjustments without any logical errors.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles edge cases, floating-point conversions, and interval adjustments without any logical errors."
+ },
+ "input_tokens": 891,
+ "output_tokens": 36,
+ "latency_s": 1.846,
+ "timestamp": "2026-12-07T15:41:26"
+}

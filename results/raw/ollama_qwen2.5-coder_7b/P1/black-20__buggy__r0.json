@@ -1,0 +1,33 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-20",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36],\n  \"reason\": \"The function does not handle the case when `write_back` is `WriteBack.NO` correctly. It should return `False` in this case, but it does not.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "reason": "The function does not handle the case when `write_back` is `WriteBack.NO` correctly. It should return `False` in this case, but it does not."
+ },
+ "input_tokens": 537,
+ "output_tokens": 114,
+ "latency_s": 56.117,
+ "timestamp": "2026-12-07T15:58:12"
+}

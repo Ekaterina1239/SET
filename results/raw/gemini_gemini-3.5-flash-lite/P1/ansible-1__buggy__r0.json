@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "ansible-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly iterates over collections, validates names, checks local and remote existence, downloads, and verifies them while respecting error-handling flags.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly iterates over collections, validates names, checks local and remote existence, downloads, and verifies them while respecting error-handling flags."
+ },
+ "input_tokens": 934,
+ "output_tokens": 44,
+ "latency_s": 2.196,
+ "timestamp": "2026-12-07T15:30:21"
+}

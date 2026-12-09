@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "black-9",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles the conditional logic for selecting grammars based on the target versions.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles the conditional logic for selecting grammars based on the target versions."
+ },
+ "input_tokens": 313,
+ "output_tokens": 33,
+ "latency_s": 1.841,
+ "timestamp": "2026-12-07T15:31:32"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-7",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [64], \"reason\": \"lookup.keys is a method object, so calling it with .keys instead of .keys() raises an AttributeError when a TypeError occurs in blending.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   64
+  ],
+  "reason": "lookup.keys is a method object, so calling it with .keys instead of .keys() raises an AttributeError when a TypeError occurs in blending."
+ },
+ "input_tokens": 1180,
+ "output_tokens": 48,
+ "latency_s": 1.872,
+ "timestamp": "2026-12-07T15:40:46"
+}

@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "ansible-7",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 12],\n  \"reason\": \"The function incorrectly checks for 'vlan_id' in 'to_remove' and 'to_set' without considering the possibility of 'vlan_id' being a key in 'to_set'. Additionally, the function appends 'no vlan {0}'.format(vlan_id)` to the commands list without checking if 'vlan_id' is in 'to_set'.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   12
+  ],
+  "reason": "The function incorrectly checks for 'vlan_id' in 'to_remove' and 'to_set' without considering the possibility of 'vlan_id' being a key in 'to_set'. Additionally, the function appends 'no vlan {0}'.format(vlan_id)` to the commands list without checking if 'vlan_id' is in 'to_set'."
+ },
+ "input_tokens": 425,
+ "output_tokens": 97,
+ "latency_s": 38.507,
+ "timestamp": "2026-12-07T17:31:59"
+}

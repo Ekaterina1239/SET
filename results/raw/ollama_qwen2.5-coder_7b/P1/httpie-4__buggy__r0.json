@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "httpie-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16, 17],\n  \"reason\": \"The headers are being converted to a list of strings, which is incorrect. The function should return a string with the headers joined by '\\r\\n'.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16,
+   17
+  ],
+  "reason": "The headers are being converted to a list of strings, which is incorrect. The function should return a string with the headers joined by '\r\n'."
+ },
+ "input_tokens": 395,
+ "output_tokens": 58,
+ "latency_s": 28.91,
+ "timestamp": "2026-12-07T16:14:31"
+}

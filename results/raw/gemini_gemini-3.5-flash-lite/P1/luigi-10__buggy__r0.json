@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly returns an iterator or collection of pending and running tasks based on a size optimization check.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly returns an iterator or collection of pending and running tasks based on a size optimization check."
+ },
+ "input_tokens": 279,
+ "output_tokens": 36,
+ "latency_s": 2.717,
+ "timestamp": "2026-12-07T15:38:44"
+}

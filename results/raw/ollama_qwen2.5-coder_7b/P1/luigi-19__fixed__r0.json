@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-19",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16, 20],\n  \"reason\": \"The function does not handle the case where `new_status` is `DISABLED` and `task.status` is not `DISABLED` correctly. This can lead to an infinite loop if `task.can_disable()` is always `True` and `task.status` is not `DISABLED`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16,
+   20
+  ],
+  "reason": "The function does not handle the case where `new_status` is `DISABLED` and `task.status` is not `DISABLED` correctly. This can lead to an infinite loop if `task.can_disable()` is always `True` and `task.status` is not `DISABLED`."
+ },
+ "input_tokens": 530,
+ "output_tokens": 87,
+ "latency_s": 39.322,
+ "timestamp": "2026-12-07T16:45:19"
+}

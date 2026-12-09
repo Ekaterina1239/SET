@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-38",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [5, 6, 7, 8],\n  \"reason\": \"The code does not handle the case where `cell.state_size` is not a sequence or does not have a `__len__` attribute. This can lead to a `TypeError` when trying to access `cell.state_size[0]`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "reason": "The code does not handle the case where `cell.state_size` is not a sequence or does not have a `__len__` attribute. This can lead to a `TypeError` when trying to access `cell.state_size[0]`."
+ },
+ "input_tokens": 257,
+ "output_tokens": 81,
+ "latency_s": 35.866,
+ "timestamp": "2026-12-07T16:34:08"
+}

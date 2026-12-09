@@ -1,0 +1,9 @@
+unidiff
+requests
+numpy
+pandas
+scipy
+matplotlib
+openai
+anthropic
+google-genai

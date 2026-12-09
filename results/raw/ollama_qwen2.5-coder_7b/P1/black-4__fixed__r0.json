@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [7, 11],\n  \"reason\": \"The code incorrectly subtracts `self.previous_after` from `before` when `self.previous_line` is not `None`, which may lead to incorrect results.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   7,
+   11
+  ],
+  "reason": "The code incorrectly subtracts `self.previous_after` from `before` when `self.previous_line` is not `None`, which may lead to incorrect results."
+ },
+ "input_tokens": 337,
+ "output_tokens": 58,
+ "latency_s": 25.048,
+ "timestamp": "2026-12-07T15:53:55"
+}

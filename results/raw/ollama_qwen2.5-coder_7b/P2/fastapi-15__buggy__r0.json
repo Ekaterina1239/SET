@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-15",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [27],\n  \"reason\": \"The function does not handle the case where `route.methods` is None, which can lead to a TypeError when calling `self.add_route`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   27
+  ],
+  "reason": "The function does not handle the case where `route.methods` is None, which can lead to a TypeError when calling `self.add_route`."
+ },
+ "input_tokens": 598,
+ "output_tokens": 52,
+ "latency_s": 37.546,
+ "timestamp": "2026-12-07T17:52:26"
+}

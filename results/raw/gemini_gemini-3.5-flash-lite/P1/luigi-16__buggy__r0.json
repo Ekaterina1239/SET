@@ -1,0 +1,20 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-16",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [15, 21], \"reason\": \"Necessary tasks are likely a collection of task objects or IDs, but checking 'task.id not in necessary_tasks' directly assumes consistency in types, and more importantly, 'get_necessary_tasks()' is only called if assistant_ids is truthy, leaving necessary_tasks undefined on line 21 if assistant_ids is empty.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   15,
+   21
+  ],
+  "reason": "Necessary tasks are likely a collection of task objects or IDs, but checking 'task.id not in necessary_tasks' directly assumes consistency in types, and more importantly, 'get_necessary_tasks()' is only called if assistant_ids is truthy, leaving necessary_tasks undefined on line 21 if assistant_ids is empty."
+ },
+ "input_tokens": 501,
+ "output_tokens": 92,
+ "latency_s": 2.008,
+ "timestamp": "2026-12-07T15:39:00"
+}

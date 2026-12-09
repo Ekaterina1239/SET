@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "black-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [7],\n  \"reason\": \"The condition to set `before` to 0 is incorrect. It should check if `self.previous_line` is `None` and if `self.previous_after` is not zero.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   7
+  ],
+  "reason": "The condition to set `before` to 0 is incorrect. It should check if `self.previous_line` is `None` and if `self.previous_after` is not zero."
+ },
+ "input_tokens": 439,
+ "output_tokens": 59,
+ "latency_s": 25.408,
+ "timestamp": "2026-12-07T17:34:47"
+}

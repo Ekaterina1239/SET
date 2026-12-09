@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-11",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4, 5],\n  \"reason\": \"The function incorrectly checks if the field type is a subclass of BaseModel or any sequence type, which is not the intended behavior for a scalar field.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4,
+   5
+  ],
+  "reason": "The function incorrectly checks if the field type is a subclass of BaseModel or any sequence type, which is not the intended behavior for a scalar field."
+ },
+ "input_tokens": 223,
+ "output_tokens": 54,
+ "latency_s": 22.053,
+ "timestamp": "2026-12-07T16:09:57"
+}

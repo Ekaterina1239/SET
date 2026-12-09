@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-9",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles the coordinate transformations, patch updates, and spine visibility for polar axes without any logical defects.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles the coordinate transformations, patch updates, and spine visibility for polar axes without any logical defects."
+ },
+ "input_tokens": 871,
+ "output_tokens": 38,
+ "latency_s": 1.643,
+ "timestamp": "2026-12-07T15:40:55"
+}

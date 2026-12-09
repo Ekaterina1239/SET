@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "cookiecutter-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [13],\n  \"reason\": \"The context dictionary is initialized as an empty `OrderedDict([])`, which is unnecessary and can be simplified to `OrderedDict()`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   13
+  ],
+  "reason": "The context dictionary is initialized as an empty `OrderedDict([])`, which is unnecessary and can be simplified to `OrderedDict()`."
+ },
+ "input_tokens": 729,
+ "output_tokens": 50,
+ "latency_s": 35.936,
+ "timestamp": "2026-12-07T17:40:38"
+}

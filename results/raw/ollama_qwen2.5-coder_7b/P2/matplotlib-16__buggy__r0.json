@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-16",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37, 42, 47],\n  \"reason\": \"The condition in line 37 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. Additionally, the conditions in lines 42 and 47 should be `vmax == 0 and vmin == 0` instead of just `vmax == 0` and `vmin == 0` to handle the case where both endpoints are zero.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37,
+   42,
+   47
+  ],
+  "reason": "The condition in line 37 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. Additionally, the conditions in lines 42 and 47 should be `vmax == 0 and vmin == 0` instead of just `vmax == 0` and `vmin == 0` to handle the case where both endpoints are zero."
+ },
+ "input_tokens": 878,
+ "output_tokens": 124,
+ "latency_s": 84.229,
+ "timestamp": "2026-12-09T10:05:14"
+}

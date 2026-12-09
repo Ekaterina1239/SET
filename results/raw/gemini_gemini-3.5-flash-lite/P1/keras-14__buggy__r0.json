@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-14",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [2], \"reason\": \"The code uses K.max(y_true, axis=-1) to process sparse labels, which incorrectly takes the maximum label in a multi-dimensional target tensor instead of squeezing the last dimension.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   2
+  ],
+  "reason": "The code uses K.max(y_true, axis=-1) to process sparse labels, which incorrectly takes the maximum label in a multi-dimensional target tensor instead of squeezing the last dimension."
+ },
+ "input_tokens": 212,
+ "output_tokens": 58,
+ "latency_s": 1.704,
+ "timestamp": "2026-12-07T15:36:08"
+}

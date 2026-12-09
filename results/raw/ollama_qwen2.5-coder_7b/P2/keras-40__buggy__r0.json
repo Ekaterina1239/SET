@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-40",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 13],\n  \"reason\": \"The function does not handle the case where `input_shape` has fewer than two elements, which can lead to an `IndexError`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   13
+  ],
+  "reason": "The function does not handle the case where `input_shape` has fewer than two elements, which can lead to an `IndexError`."
+ },
+ "input_tokens": 449,
+ "output_tokens": 55,
+ "latency_s": 29.291,
+ "timestamp": "2026-12-07T18:22:03"
+}

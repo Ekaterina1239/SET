@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-14",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles the optional bbox argument using a unique sentinel value and delegates the rest of the updates to the superclass before updating the bbox.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles the optional bbox argument using a unique sentinel value and delegates the rest of the updates to the superclass before updating the bbox."
+ },
+ "input_tokens": 236,
+ "output_tokens": 45,
+ "latency_s": 13.386,
+ "timestamp": "2026-12-07T15:41:19"
+}

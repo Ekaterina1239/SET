@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "httpie-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The code correctly builds the HTTP request line and headers, handles missing Host headers, and properly formats them into a string.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The code correctly builds the HTTP request line and headers, handles missing Host headers, and properly formats them into a string."
+ },
+ "input_tokens": 429,
+ "output_tokens": 40,
+ "latency_s": 1.892,
+ "timestamp": "2026-12-07T15:35:08"
+}

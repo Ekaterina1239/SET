@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-17",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37, 42, 47],\n  \"reason\": \"The condition in line 37 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. The conditions in lines 42 and 47 are redundant and can be simplified.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37,
+   42,
+   47
+  ],
+  "reason": "The condition in line 37 should be `maxabsvalue < tiny` instead of `maxabsvalue < (1e6 / tiny) * np.finfo(float).tiny`. The conditions in lines 42 and 47 are redundant and can be simplified."
+ },
+ "input_tokens": 872,
+ "output_tokens": 87,
+ "latency_s": 58.584,
+ "timestamp": "2026-12-09T10:07:37"
+}

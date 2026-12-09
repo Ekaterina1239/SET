@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "ansible-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 6],\n  \"reason\": \"The function returns a command to remove the VLAN ID if it is in the `to_remove` list, but it does not handle the case where the VLAN ID is in the `to_set` list. Additionally, the function does not handle the case where the VLAN ID is not in either `to_remove` or `to_set`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   6
+  ],
+  "reason": "The function returns a command to remove the VLAN ID if it is in the `to_remove` list, but it does not handle the case where the VLAN ID is in the `to_set` list. Additionally, the function does not handle the case where the VLAN ID is not in either `to_remove` or `to_set`."
+ },
+ "input_tokens": 336,
+ "output_tokens": 93,
+ "latency_s": 41.213,
+ "timestamp": "2026-12-07T15:51:34"
+}

@@ -1,0 +1,26 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "ansible-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11, 12, 13, 14, 15, 16, 17],\n  \"reason\": \"The code attempts to update `debian_facts['distribution_release']` with the output of a command, but it does not handle the case where the command fails or the output is not as expected. This could lead to incorrect or incomplete facts.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "reason": "The code attempts to update `debian_facts['distribution_release']` with the output of a command, but it does not handle the case where the command fails or the output is not as expected. This could lead to incorrect or incomplete facts."
+ },
+ "input_tokens": 1017,
+ "output_tokens": 100,
+ "latency_s": 51.028,
+ "timestamp": "2026-12-07T15:50:23"
+}

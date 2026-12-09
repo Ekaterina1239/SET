@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-14",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [2],\n  \"reason\": \"The function uses `K.cast(K.max(y_true, axis=-1), 'int32')`, which will cast the maximum value of `y_true` to an integer, but `K.in_top_k` expects the true labels to be integers representing the indices of the top k predictions. This will not work correctly if `y_true` contains one-hot encoded labels.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   2
+  ],
+  "reason": "The function uses `K.cast(K.max(y_true, axis=-1), 'int32')`, which will cast the maximum value of `y_true` to an integer, but `K.in_top_k` expects the true labels to be integers representing the indices of the top k predictions. This will not work correctly if `y_true` contains one-hot encoded labels."
+ },
+ "input_tokens": 300,
+ "output_tokens": 97,
+ "latency_s": 36.091,
+ "timestamp": "2026-12-07T18:01:35"
+}

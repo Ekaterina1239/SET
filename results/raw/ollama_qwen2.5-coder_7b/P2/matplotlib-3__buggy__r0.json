@@ -1,0 +1,17 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-3",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function appears to be correctly resetting various attributes and calling a marker function. There are no obvious defects in the logic or handling of edge cases.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function appears to be correctly resetting various attributes and calling a marker function. There are no obvious defects in the logic or handling of edge cases."
+ },
+ "input_tokens": 371,
+ "output_tokens": 49,
+ "latency_s": 26.858,
+ "timestamp": "2026-12-09T09:57:38"
+}

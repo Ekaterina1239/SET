@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-5",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [63, 64],\n  \"reason\": \"The variable `untar_fpath` is assigned before `fpath`, but `fpath` is not assigned if `untar` is False. This leads to an undefined variable `fpath` when `untar` is False.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   63,
+   64
+  ],
+  "reason": "The variable `untar_fpath` is assigned before `fpath`, but `fpath` is not assigned if `untar` is False. This leads to an undefined variable `fpath` when `untar` is False."
+ },
+ "input_tokens": 1840,
+ "output_tokens": 76,
+ "latency_s": 73.019,
+ "timestamp": "2026-12-07T17:56:38"
+}

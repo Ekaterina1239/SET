@@ -1,0 +1,21 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-5",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [66, 67, 68],\n  \"reason\": \"The code incorrectly assumes that if `untar` is True, the file should be saved with a `.tar.gz` extension, which is not always the case. The correct approach is to save the file with its original extension and then extract it if necessary.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   66,
+   67,
+   68
+  ],
+  "reason": "The code incorrectly assumes that if `untar` is True, the file should be saved with a `.tar.gz` extension, which is not always the case. The correct approach is to save the file with its original extension and then extract it if necessary."
+ },
+ "input_tokens": 1878,
+ "output_tokens": 83,
+ "latency_s": 60.972,
+ "timestamp": "2026-12-07T17:57:38"
+}

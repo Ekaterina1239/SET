@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "matplotlib-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [58, 61],\n  \"reason\": \"The `lookup.keys` should be `lookup.keys()` to get the set of keys.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   58,
+   61
+  ],
+  "reason": "The `lookup.keys` should be `lookup.keys()` to get the set of keys."
+ },
+ "input_tokens": 1223,
+ "output_tokens": 45,
+ "latency_s": 24.738,
+ "timestamp": "2026-12-09T09:59:20"
+}

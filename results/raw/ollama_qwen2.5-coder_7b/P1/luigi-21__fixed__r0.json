@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-21",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [14, 15],\n  \"reason\": \"The function does not import the `sys` module, which is used to access command-line arguments.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   14,
+   15
+  ],
+  "reason": "The function does not import the `sys` module, which is used to access command-line arguments."
+ },
+ "input_tokens": 405,
+ "output_tokens": 47,
+ "latency_s": 20.738,
+ "timestamp": "2026-12-07T16:46:15"
+}

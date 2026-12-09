@@ -1,0 +1,30 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-25",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42],\n  \"reason\": \"The code for handling 'channels_first' and 'channels_last' data formats is duplicated and can be simplified.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42
+  ],
+  "reason": "The code for handling 'channels_first' and 'channels_last' data formats is duplicated and can be simplified."
+ },
+ "input_tokens": 994,
+ "output_tokens": 89,
+ "latency_s": 62.741,
+ "timestamp": "2026-12-07T16:30:30"
+}

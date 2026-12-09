@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-6",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The code attempts to modify `received_body` if it is a single non-embedded field, but this can lead to unexpected behavior if `received_body` is not a dictionary. Additionally, the code does not handle the case where `received_body` is `None`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The code attempts to modify `received_body` if it is a single non-embedded field, but this can lead to unexpected behavior if `received_body` is not a dictionary. Additionally, the code does not handle the case where `received_body` is `None`."
+ },
+ "input_tokens": 957,
+ "output_tokens": 82,
+ "latency_s": 49.872,
+ "timestamp": "2026-12-07T17:47:37"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.8-flash",
+ "prompt": "P1",
+ "id": "ansible-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": null}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "None"
+ },
+ "input_tokens": 934,
+ "output_tokens": 16,
+ "latency_s": 25.398,
+ "timestamp": "2026-12-06T00:07:16"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-1",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The `configure_http_handler` method is called on `metrics`, but it is not clear if `metrics` is an instance of a class that has this method. This could lead to an AttributeError if `metrics` does not have the `configure_http_handler` method.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The `configure_http_handler` method is called on `metrics`, but it is not clear if `metrics` is an instance of a class that has this method. This could lead to an AttributeError if `metrics` does not have the `configure_http_handler` method."
+ },
+ "input_tokens": 290,
+ "output_tokens": 76,
+ "latency_s": 29.638,
+ "timestamp": "2026-12-07T18:23:05"
+}

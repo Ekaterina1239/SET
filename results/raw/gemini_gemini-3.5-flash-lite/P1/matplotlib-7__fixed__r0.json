@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "matplotlib-7",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [64], \"reason\": \"lookup.keys is a method object, so calling it without parentheses raises an AttributeError, preventing the correct error message from being formatted.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   64
+  ],
+  "reason": "lookup.keys is a method object, so calling it without parentheses raises an AttributeError, preventing the correct error message from being formatted."
+ },
+ "input_tokens": 1183,
+ "output_tokens": 45,
+ "latency_s": 1.294,
+ "timestamp": "2026-12-07T15:40:53"
+}

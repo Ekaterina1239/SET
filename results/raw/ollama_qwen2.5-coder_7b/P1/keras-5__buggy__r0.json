@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-5",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [63, 64],\n  \"reason\": \"The variable `untar_fpath` is assigned before it is used, which will raise a NameError if `untar` is False.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   63,
+   64
+  ],
+  "reason": "The variable `untar_fpath` is assigned before it is used, which will raise a NameError if `untar` is False."
+ },
+ "input_tokens": 1738,
+ "output_tokens": 56,
+ "latency_s": 73.037,
+ "timestamp": "2026-12-07T16:17:01"
+}

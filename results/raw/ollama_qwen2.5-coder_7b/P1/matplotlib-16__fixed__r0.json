@@ -1,0 +1,31 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-16",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53],\n  \"reason\": \"The code attempts to expand the interval when it is too small, but it does not handle the case where the interval is already at the double precision resolution limit. This can lead to incorrect results or even overflow errors.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53
+  ],
+  "reason": "The code attempts to expand the interval when it is too small, but it does not handle the case where the interval is already at the double precision resolution limit. This can lead to incorrect results or even overflow errors."
+ },
+ "input_tokens": 850,
+ "output_tokens": 114,
+ "latency_s": 43.522,
+ "timestamp": "2026-12-07T17:00:20"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-31",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [22],\n  \"reason\": \"The `epsilon()` function is not defined in the provided code snippet. This will cause a NameError when the function is called.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   22
+  ],
+  "reason": "The `epsilon()` function is not defined in the provided code snippet. This will cause a NameError when the function is called."
+ },
+ "input_tokens": 480,
+ "output_tokens": 49,
+ "latency_s": 28.902,
+ "timestamp": "2026-12-07T16:33:10"
+}

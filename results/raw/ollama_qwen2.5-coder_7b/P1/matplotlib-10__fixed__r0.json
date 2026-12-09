@@ -1,0 +1,23 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [15, 16, 17, 18, 19],\n  \"reason\": \"The code attempts to clear and update `_major_tick_kw` and `_minor_tick_kw` when `reset` is `True`, but it does not handle the case where `which` is `'both'` correctly. This can lead to unexpected behavior if both major and minor ticks are being reset.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "reason": "The code attempts to clear and update `_major_tick_kw` and `_minor_tick_kw` when `reset` is `True`, but it does not handle the case where `which` is `'both'` correctly. This can lead to unexpected behavior if both major and minor ticks are being reset."
+ },
+ "input_tokens": 621,
+ "output_tokens": 99,
+ "latency_s": 36.831,
+ "timestamp": "2026-12-07T16:57:55"
+}

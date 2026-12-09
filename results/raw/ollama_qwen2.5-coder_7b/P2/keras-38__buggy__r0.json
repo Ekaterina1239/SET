@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-38",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [3, 5, 6, 7],\n  \"reason\": \"The function does not handle the case where `cell.state_size` is not a tuple or does not have a `__len__` attribute, which could lead to a TypeError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   3,
+   5,
+   6,
+   7
+  ],
+  "reason": "The function does not handle the case where `cell.state_size` is not a tuple or does not have a `__len__` attribute, which could lead to a TypeError."
+ },
+ "input_tokens": 359,
+ "output_tokens": 67,
+ "latency_s": 29.968,
+ "timestamp": "2026-12-07T18:17:01"
+}

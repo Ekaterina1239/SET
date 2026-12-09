@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "black-9",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [4], \"reason\": \"The logic in line 4 checks `all(not version.is_python2() for version in target_versions)`, which means 'if none of the target versions are Python 2', but the comment and intent suggest filtering for Python 3-only targets (or avoiding Python 2). If target_versions contains a mix of Python 2 and Python 3, it incorrectly falls through to the Python 3-only grammar branch.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The logic in line 4 checks `all(not version.is_python2() for version in target_versions)`, which means 'if none of the target versions are Python 2', but the comment and intent suggest filtering for Python 3-only targets (or avoiding Python 2). If target_versions contains a mix of Python 2 and Python 3, it incorrectly falls through to the Python 3-only grammar branch."
+ },
+ "input_tokens": 301,
+ "output_tokens": 108,
+ "latency_s": 2.486,
+ "timestamp": "2026-12-07T15:31:12"
+}

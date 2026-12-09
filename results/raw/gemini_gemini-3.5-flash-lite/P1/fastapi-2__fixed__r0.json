@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-2",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly instantiates an APIWebSocketRoute and appends it to the routes list.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly instantiates an APIWebSocketRoute and appends it to the routes list."
+ },
+ "input_tokens": 253,
+ "output_tokens": 34,
+ "latency_s": 1.736,
+ "timestamp": "2026-12-07T15:33:42"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly filters tasks based on state optimization logic using standard functional filtering.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly filters tasks based on state optimization logic using standard functional filtering."
+ },
+ "input_tokens": 296,
+ "output_tokens": 31,
+ "latency_s": 1.796,
+ "timestamp": "2026-12-07T15:38:52"
+}

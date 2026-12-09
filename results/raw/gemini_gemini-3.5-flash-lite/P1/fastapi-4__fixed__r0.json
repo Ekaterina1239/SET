@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly builds and returns the OpenAPI path dictionary, security schemes, and definitions without any execution errors or logical flaws.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly builds and returns the OpenAPI path dictionary, security schemes, and definitions without any execution errors or logical flaws."
+ },
+ "input_tokens": 1835,
+ "output_tokens": 40,
+ "latency_s": 1.7,
+ "timestamp": "2026-12-07T15:34:27"
+}

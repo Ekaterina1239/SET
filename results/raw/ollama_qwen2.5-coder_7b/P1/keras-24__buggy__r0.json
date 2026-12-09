@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-24",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4, 60],\n  \"reason\": \"The code attempts to get a session from Keras, but if no session is available, it will raise an error. Additionally, if `self.write_graph` is False, `self.writer` will be created without a session, which will also raise an error.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4,
+   60
+  ],
+  "reason": "The code attempts to get a session from Keras, but if no session is available, it will raise an error. Additionally, if `self.write_graph` is False, `self.writer` will be created without a session, which will also raise an error."
+ },
+ "input_tokens": 1205,
+ "output_tokens": 79,
+ "latency_s": 62.838,
+ "timestamp": "2026-12-07T16:28:22"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "fastapi-11",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly checks the conditions for a scalar field including shape, type, schema, and recursive sub-fields.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly checks the conditions for a scalar field including shape, type, schema, and recursive sub-fields."
+ },
+ "input_tokens": 298,
+ "output_tokens": 39,
+ "latency_s": 1.497,
+ "timestamp": "2026-12-07T15:34:44"
+}

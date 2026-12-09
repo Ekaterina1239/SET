@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-13",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles existence checks, directory creation, and renaming.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles existence checks, directory creation, and renaming."
+ },
+ "input_tokens": 258,
+ "output_tokens": 29,
+ "latency_s": 1.444,
+ "timestamp": "2026-12-07T15:38:53"
+}

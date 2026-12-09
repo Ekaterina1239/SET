@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "fastapi-4",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [37, 38],\n  \"reason\": \"The function calls itself recursively within a loop, which can lead to a stack overflow if the recursion depth is too high.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   37,
+   38
+  ],
+  "reason": "The function calls itself recursively within a loop, which can lead to a stack overflow if the recursion depth is too high."
+ },
+ "input_tokens": 1553,
+ "output_tokens": 51,
+ "latency_s": 59.199,
+ "timestamp": "2026-12-07T16:04:42"
+}

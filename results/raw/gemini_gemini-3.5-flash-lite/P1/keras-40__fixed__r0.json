@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-40",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly handles both list and single input shapes, computes the state size and output dimensions appropriately, and formats the return shape based on return_sequences and return_state flags.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly handles both list and single input shapes, computes the state size and output dimensions appropriately, and formats the return shape based on return_sequences and return_state flags."
+ },
+ "input_tokens": 405,
+ "output_tokens": 52,
+ "latency_s": 1.55,
+ "timestamp": "2026-12-07T15:38:07"
+}

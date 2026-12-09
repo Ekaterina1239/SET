@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-24",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The loop variable 'value' overwrites the function argument 'value' used in the outer scope, corrupting the iteration over the dictionary items.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The loop variable 'value' overwrites the function argument 'value' used in the outer scope, corrupting the iteration over the dictionary items."
+ },
+ "input_tokens": 209,
+ "output_tokens": 55,
+ "latency_s": 2.527,
+ "timestamp": "2026-12-07T15:39:54"
+}

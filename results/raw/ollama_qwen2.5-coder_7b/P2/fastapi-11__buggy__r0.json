@@ -1,0 +1,17 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-11",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": false,\n  \"lines\": [],\n  \"reason\": \"The function is correct and does not contain any defects.\"\n}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function is correct and does not contain any defects."
+ },
+ "input_tokens": 325,
+ "output_tokens": 31,
+ "latency_s": 19.989,
+ "timestamp": "2026-12-07T17:50:01"
+}

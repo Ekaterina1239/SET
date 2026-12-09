@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-4",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4],\n  \"reason\": \"The line `self.updates = [K.update_add(self.iterations, 1)]` overwrites the `self.updates` list, which is not intended. This will cause the list to only contain the iteration update and not the optimizer updates.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "The line `self.updates = [K.update_add(self.iterations, 1)]` overwrites the `self.updates` list, which is not intended. This will cause the list to only contain the iteration update and not the optimizer updates."
+ },
+ "input_tokens": 236,
+ "output_tokens": 73,
+ "latency_s": 32.156,
+ "timestamp": "2026-12-07T16:15:26"
+}

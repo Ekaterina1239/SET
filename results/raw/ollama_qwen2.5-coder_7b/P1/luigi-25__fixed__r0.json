@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-25",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [6, 11],\n  \"reason\": \"The function does not handle the case where `self.table` is `None` or an empty string, which could lead to a `TypeError` when checking `if not (self.table)`. Additionally, the connection is not checked for validity before attempting to use it in `self.does_table_exist(connection)` and other operations.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   6,
+   11
+  ],
+  "reason": "The function does not handle the case where `self.table` is `None` or an empty string, which could lead to a `TypeError` when checking `if not (self.table)`. Additionally, the connection is not checked for validity before attempting to use it in `self.does_table_exist(connection)` and other operations."
+ },
+ "input_tokens": 417,
+ "output_tokens": 92,
+ "latency_s": 34.449,
+ "timestamp": "2026-12-07T16:49:00"
+}

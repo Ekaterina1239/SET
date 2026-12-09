@@ -1,0 +1,26 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "fastapi-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12, 13, 14, 15, 16, 17, 18],\n  \"reason\": \"The function does not handle the case where `field.validate` returns a `ValidationError` directly, which can lead to an unhandled exception.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "reason": "The function does not handle the case where `field.validate` returns a `ValidationError` directly, which can lead to an unhandled exception."
+ },
+ "input_tokens": 511,
+ "output_tokens": 79,
+ "latency_s": 32.85,
+ "timestamp": "2026-12-07T17:49:41"
+}

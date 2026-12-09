@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-24",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4, 64],\n  \"reason\": \"The session is not initialized before it is used in lines 4 and 64, which can lead to errors if the session is not properly set up.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4,
+   64
+  ],
+  "reason": "The session is not initialized before it is used in lines 4 and 64, which can lead to errors if the session is not properly set up."
+ },
+ "input_tokens": 1357,
+ "output_tokens": 58,
+ "latency_s": 65.273,
+ "timestamp": "2026-12-07T16:29:27"
+}

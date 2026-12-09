@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-24",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [5],\n  \"reason\": \"The `+=` operator is used to concatenate lists in place, which can lead to unexpected behavior if the list is not empty. It's better to use `command.extend([name, '\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   5
+  ],
+  "reason": "The `+=` operator is used to concatenate lists in place, which can lead to unexpected behavior if the list is not empty. It's better to use `command.extend([name, '"
+ },
+ "input_tokens": 210,
+ "output_tokens": 60,
+ "latency_s": 23.76,
+ "timestamp": "2026-12-07T16:47:19"
+}

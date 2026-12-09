@@ -1,0 +1,31 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-17",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53],\n  \"reason\": \"The code attempts to expand the interval by setting `vmin` and `vmax` to `-expander` and `expander` respectively when the interval is too small, but it does not handle the case where `vmin` and `vmax` are both zero or very close to zero correctly. This can lead to incorrect results.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53
+  ],
+  "reason": "The code attempts to expand the interval by setting `vmin` and `vmax` to `-expander` and `expander` respectively when the interval is too small, but it does not handle the case where `vmin` and `vmax` are both zero or very close to zero correctly. This can lead to incorrect results."
+ },
+ "input_tokens": 844,
+ "output_tokens": 141,
+ "latency_s": 50.833,
+ "timestamp": "2026-12-07T17:01:50"
+}

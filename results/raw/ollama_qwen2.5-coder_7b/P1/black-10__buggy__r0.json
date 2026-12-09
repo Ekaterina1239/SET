@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "black-10",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [24],\n  \"reason\": \"The function does not handle unexpected empty lines correctly. It resets the current_column to 0, which might not be the intended behavior.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   24
+  ],
+  "reason": "The function does not handle unexpected empty lines correctly. It resets the current_column to 0, which might not be the intended behavior."
+ },
+ "input_tokens": 415,
+ "output_tokens": 50,
+ "latency_s": 26.683,
+ "timestamp": "2026-12-07T15:55:32"
+}

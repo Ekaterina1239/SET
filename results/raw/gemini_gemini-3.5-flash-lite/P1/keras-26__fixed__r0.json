@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "keras-26",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly reads from TensorArrays, executes the step function with states and constants, handles learning phase flags, applies masking, writes to the output TensorArray, and returns the expected tuple.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly reads from TensorArrays, executes the step function with states and constants, handles learning phase flags, applies masking, writes to the output TensorArray, and returns the expected tuple."
+ },
+ "input_tokens": 601,
+ "output_tokens": 54,
+ "latency_s": 2.501,
+ "timestamp": "2026-12-07T15:37:33"
+}

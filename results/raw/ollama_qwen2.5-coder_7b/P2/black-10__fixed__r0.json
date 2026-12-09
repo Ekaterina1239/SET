@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "black-10",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [10, 11],\n  \"reason\": \"The function does not handle the case where the current line is empty and the current column is less than the target column correctly. It should return an empty string and the remaining prefix, but it does not.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   10,
+   11
+  ],
+  "reason": "The function does not handle the case where the current line is empty and the current column is less than the target column correctly. It should return an empty string and the remaining prefix, but it does not."
+ },
+ "input_tokens": 498,
+ "output_tokens": 68,
+ "latency_s": 29.284,
+ "timestamp": "2026-12-07T17:36:40"
+}

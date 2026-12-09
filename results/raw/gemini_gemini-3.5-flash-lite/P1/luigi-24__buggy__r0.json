@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "luigi-24",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\"has_bug\": true, \"lines\": [4], \"reason\": \"Reusing the loop variable 'value' overwrites the dictionary's value iterator during iteration, leading to incorrect behavior or infinite loops.\"}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4
+  ],
+  "reason": "Reusing the loop variable 'value' overwrites the dictionary's value iterator during iteration, leading to incorrect behavior or infinite loops."
+ },
+ "input_tokens": 211,
+ "output_tokens": 45,
+ "latency_s": 1.389,
+ "timestamp": "2026-12-07T15:39:51"
+}

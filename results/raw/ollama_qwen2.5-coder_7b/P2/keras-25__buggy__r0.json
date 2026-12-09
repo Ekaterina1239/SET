@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-25",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [36, 40],\n  \"reason\": \"The code attempts to reverse the 'RGB' to 'BGR' conversion for 'channels_first' data format in lines 36 and 40, but it does not handle the case where the input array has fewer than 3 dimensions. This will raise an IndexError.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   36,
+   40
+  ],
+  "reason": "The code attempts to reverse the 'RGB' to 'BGR' conversion for 'channels_first' data format in lines 36 and 40, but it does not handle the case where the input array has fewer than 3 dimensions. This will raise an IndexError."
+ },
+ "input_tokens": 1096,
+ "output_tokens": 83,
+ "latency_s": 68.97,
+ "timestamp": "2026-12-07T18:13:22"
+}

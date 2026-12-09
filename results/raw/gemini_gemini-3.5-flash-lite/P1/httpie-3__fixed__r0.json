@@ -1,0 +1,17 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt": "P1",
+ "id": "httpie-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\"has_bug\": false, \"lines\": [], \"reason\": \"The function correctly iterates through request headers, handles None values, performs decoding, checks for the User-Agent condition, and filters out headers matching ignored prefixes before updating the session headers.\"}",
+ "parsed": {
+  "has_bug": false,
+  "lines": [],
+  "reason": "The function correctly iterates through request headers, handles None values, performs decoding, checks for the User-Agent condition, and filters out headers matching ignored prefixes before updating the session headers."
+ },
+ "input_tokens": 364,
+ "output_tokens": 52,
+ "latency_s": 1.895,
+ "timestamp": "2026-12-07T15:35:05"
+}

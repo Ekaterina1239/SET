@@ -1,0 +1,26 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-33",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [19, 24, 31, 33, 34, 37, 40, 41],\n  \"reason\": \"The function does not handle non-reprable arguments correctly, which can lead to mysterious errors. Additionally, there are off-by-one errors in the handling of positional and keyword arguments.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   19,
+   24,
+   31,
+   33,
+   34,
+   37,
+   40,
+   41
+  ],
+  "reason": "The function does not handle non-reprable arguments correctly, which can lead to mysterious errors. Additionally, there are off-by-one errors in the handling of positional and keyword arguments."
+ },
+ "input_tokens": 926,
+ "output_tokens": 87,
+ "latency_s": 76.746,
+ "timestamp": "2026-12-08T21:45:44"
+}

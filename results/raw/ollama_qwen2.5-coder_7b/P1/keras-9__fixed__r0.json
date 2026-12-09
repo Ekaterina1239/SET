@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "keras-9",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [11, 12],\n  \"reason\": \"The function attempts to modify the `docstring` in-place, but it does not return the modified `docstring`. The `docstring` is modified in line 11, but the modified version is not returned until line 42, which is too late.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   11,
+   12
+  ],
+  "reason": "The function attempts to modify the `docstring` in-place, but it does not return the modified `docstring`. The `docstring` is modified in line 11, but the modified version is not returned until line 42, which is too late."
+ },
+ "input_tokens": 709,
+ "output_tokens": 82,
+ "latency_s": 48.128,
+ "timestamp": "2026-12-07T16:21:47"
+}

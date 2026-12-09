@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-7",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [59, 61],\n  \"reason\": \"The `blend_mode` callable is not being passed the correct number of arguments. It should receive an MxNx3 RGB array and an MxNx1 hillshade array, but it is receiving an MxNx3 RGB array and an MxNx3 hillshade array.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   59,
+   61
+  ],
+  "reason": "The `blend_mode` callable is not being passed the correct number of arguments. It should receive an MxNx3 RGB array and an MxNx1 hillshade array, but it is receiving an MxNx3 RGB array and an MxNx3 hillshade array."
+ },
+ "input_tokens": 1120,
+ "output_tokens": 84,
+ "latency_s": 56.701,
+ "timestamp": "2026-12-07T16:54:04"
+}

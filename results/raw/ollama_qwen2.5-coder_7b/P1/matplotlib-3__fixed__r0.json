@@ -1,0 +1,19 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "matplotlib-3",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [15],\n  \"reason\": \"The line `self._filled = self._fillstyle != 'none'` should be indented to be part of the `_recache` method.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   15
+  ],
+  "reason": "The line `self._filled = self._fillstyle != 'none'` should be indented to be part of the `_recache` method."
+ },
+ "input_tokens": 321,
+ "output_tokens": 54,
+ "latency_s": 21.065,
+ "timestamp": "2026-12-07T16:53:07"
+}

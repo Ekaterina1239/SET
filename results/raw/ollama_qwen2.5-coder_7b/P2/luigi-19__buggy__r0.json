@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "luigi-19",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [17, 20],\n  \"reason\": \"The `new_status` is reassigned to `DISABLED` when `task.has_excessive_failures()` is true, but the `task.status` is not updated accordingly. This can lead to an inconsistent state where `task.status` is not `DISABLED` but `new_status` is.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   17,
+   20
+  ],
+  "reason": "The `new_status` is reassigned to `DISABLED` when `task.has_excessive_failures()` is true, but the `task.status` is not updated accordingly. This can lead to an inconsistent state where `task.status` is not `DISABLED` but `new_status` is."
+ },
+ "input_tokens": 625,
+ "output_tokens": 88,
+ "latency_s": 60.809,
+ "timestamp": "2026-12-07T23:22:30"
+}

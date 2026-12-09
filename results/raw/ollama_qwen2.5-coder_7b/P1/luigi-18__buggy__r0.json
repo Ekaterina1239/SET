@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P1",
+ "id": "luigi-18",
+ "variant": "buggy",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [16, 20],\n  \"reason\": \"The function does not handle the case where `new_status` is `DISABLED` and `task.status` is not `DISABLED` correctly. The `new_status` should be set to `DISABLED` only if `task.status` is not already `DISABLED`.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   16,
+   20
+  ],
+  "reason": "The function does not handle the case where `new_status` is `DISABLED` and `task.status` is not `DISABLED` correctly. The `new_status` should be set to `DISABLED` only if `task.status` is not already `DISABLED`."
+ },
+ "input_tokens": 530,
+ "output_tokens": 84,
+ "latency_s": 39.211,
+ "timestamp": "2026-12-07T16:43:43"
+}

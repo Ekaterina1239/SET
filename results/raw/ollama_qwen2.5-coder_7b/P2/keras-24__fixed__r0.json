@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen2.5-coder:7b",
+ "prompt": "P2",
+ "id": "keras-24",
+ "variant": "fixed",
+ "run": 0,
+ "raw": "{\n  \"has_bug\": true,\n  \"lines\": [4, 64],\n  \"reason\": \"The code attempts to get a session with `K.get_session()`, which is deprecated in TensorFlow 2.x. Additionally, if `self.write_graph` is False, `self.writer` is initialized without a session, which will raise an error when trying to write summaries.\"\n}",
+ "parsed": {
+  "has_bug": true,
+  "lines": [
+   4,
+   64
+  ],
+  "reason": "The code attempts to get a session with `K.get_session()`, which is deprecated in TensorFlow 2.x. Additionally, if `self.write_graph` is False, `self.writer` is initialized without a session, which will raise an error when trying to write summaries."
+ },
+ "input_tokens": 1459,
+ "output_tokens": 81,
+ "latency_s": 71.892,
+ "timestamp": "2026-12-07T18:12:13"
+}
