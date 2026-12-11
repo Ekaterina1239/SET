@@ -32,8 +32,13 @@ OUT = Path("results")
 
 
 def short(model: str, prompt: str) -> str:
-    name = model.split(":", 1)[1].replace("gemini-", "").replace("qwen2.5-coder:", "qwen-")
-    return f"{name} {prompt}"
+    """Readable label for figures, e.g. 'Qwen2.5-Coder 7B (P1)', 'Gemini 3.5-flash-lite (P1)'."""
+    name = model.split(":", 1)[1]
+    if name.startswith("qwen2.5-coder:"):
+        name = "Qwen2.5-Coder " + name.split(":", 1)[1].upper()
+    elif name.startswith("gemini-"):
+        name = "Gemini " + name[len("gemini-"):]
+    return f"{name} ({prompt})"
 
 
 def p_hit_random(n: int, near: set[int], k: int) -> float:
@@ -93,13 +98,18 @@ def save(fig, name):
 def fig_discrimination(t: pd.DataFrame):
     fig, ax = plt.subplots(figsize=(COL_W, 3.0))
     ax.plot([0, 100], [0, 100], ls="--", lw=0.8, color="grey")
-    ax.text(58, 50, "no discrimination", rotation=45, color="grey", fontsize=7)
+    ax.text(57, 51, "no discrimination", rotation=45, color="grey", fontsize=7,
+            ha="center", va="center", rotation_mode="anchor")
+    # text sits just below the diagonal, away from the points
     for _, r in t.iterrows():
         local = r.model.startswith("ollama:")
         ax.scatter(r.FPR_alarm_on_fixed * 100, r.TPR_alarm_on_faulty * 100, s=28,
                    marker="o" if local else "s", facecolors="black" if local else "white", edgecolors="black", zorder=3)
-        ax.annotate(r.label, (r.FPR_alarm_on_fixed * 100, r.TPR_alarm_on_faulty * 100),
-                    xytext=(4, -9), textcoords="offset points", fontsize=6.5)
+        x, y = r.FPR_alarm_on_fixed * 100, r.TPR_alarm_on_faulty * 100
+        right = x > 60  # points near the right edge get their label on the left
+        ax.annotate(f"{r.label}\n{y:.1f}% / {x:.1f}%", (x, y),
+                    xytext=((-6, -8) if y > 90 else (-6, 2)) if right else (6, -2), textcoords="offset points",
+                    ha="right" if right else "left", va="center", fontsize=6.5)
     ax.set_xlim(0, 100); ax.set_ylim(0, 100)
     ax.set_xlabel("Alarms on fixed (correct) code, % (false-alarm rate)")
     ax.set_ylabel("Alarms on faulty code, %")
@@ -109,20 +119,26 @@ def fig_discrimination(t: pd.DataFrame):
 
 
 def fig_vs_random(t: pd.DataFrame):
-    labels = list(t.label)
+    order = sorted(t.label, key=lambda l: (not l.startswith("Qwen"), l))  # Qwen P1, Qwen P2, then cloud models
+    t = t.set_index("label").loc[order].reset_index()
+    labels = [l.replace("Qwen2.5-Coder ", "Qwen ").replace("3.5-flash-lite", "flash-lite").replace(" (", "\n(")
+              for l in t.label]
     x = range(len(labels))
     w = 0.2
     fig, ax = plt.subplots(figsize=(COL_W, 2.6))
     bars = [("recall_pm2", "Model, ±2 lines", "black", None), ("random_pm2", "Random, ±2 lines", "white", None),
             ("recall_exact", "Model, exact line", "grey", None), ("random_exact", "Random, exact line", "white", "///")]
     for i, (col, name, color, hatch) in enumerate(bars):
-        ax.bar([xi + (i - 1.5) * w for xi in x], t[col] * 100, w, label=name, color=color,
-               edgecolor="black", linewidth=0.5, hatch=hatch)
-    ax.set_xticks(list(x)); ax.set_xticklabels(labels, rotation=20, ha="right")
+        ax.bar([xi + (i - 1.5) * w for xi in x], t[col] * 100, w * 0.9, label=name, color=color,
+               edgecolor="black", linewidth=0.5, hatch=hatch, zorder=3)
+    ax.set_xticks(list(x)); ax.set_xticklabels(labels)
     ax.set_ylabel("Faults localized, %")
-    ax.set_ylim(0, 100)
-    ax.legend(ncol=2, frameon=False, loc="upper right")
-    ax.grid(axis="y", alpha=0.3, lw=0.5)
+    ax.set_ylim(0, 70)
+    ax.grid(axis="y", alpha=0.3, lw=0.5, zorder=0)
+    ax.spines[["top", "right"]].set_visible(False)
+    # legend above the plot, so it never covers the bars
+    ax.legend(ncol=2, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0))
+    fig.tight_layout()
     save(fig, "fig_vs_random")
 
 
